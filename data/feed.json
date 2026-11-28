@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-11-28T12:48:23.345Z",
+  "updatedAt": "2026-11-28T20:49:03.779Z",
   "events": [
+    {
+      "type": "restock",
+      "item": {
+        "id": "clabo:378688",
+        "source": "clabo",
+        "sourceLabel": "カードラボ",
+        "title": "[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]",
+        "url": "https://www.c-labo-online.jp/product/378688",
+        "rawUrl": "https://www.c-labo-online.jp/product/378688",
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f32303235303830365f6363623162632e6a706700333230000074006669745f686569676874.jpg",
+        "price": 5808,
+        "inStock": true,
+        "shop": "カードラボ",
+        "reviewCount": null,
+        "reviewAverage": null
+      },
+      "label": "在庫復活",
+      "emoji": "🔥",
+      "score": 120,
+      "watchId": "gundam-cg",
+      "watchLabel": "ガンダムカードゲーム",
+      "detectedAt": "2026-11-28T20:48:38.624Z",
+      "post": {
+        "textWithLink": "🔥【在庫復活】ガンダムカードゲーム\n[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]\n¥5,808／カードラボ\nhttps://www.c-labo-online.jp/product/378688",
+        "textNoLink": "🔥【在庫復活】ガンダムカードゲーム\n[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]\n¥5,808／カードラボ\n🔗 詳細はプロフィールのリンクから",
+        "lenWithLink": 176,
+        "lenNoLink": 186,
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f32303235303830365f6363623162632e6a706700333230000074006669745f686569676874.jpg"
+      }
+    },
+    {
+      "type": "new",
+      "item": {
+        "id": "clabo:356649",
+        "source": "clabo",
+        "sourceLabel": "カードラボ",
+        "title": "【遊戯】共命の翼ガルーラ【プリズマティックシークレット/融合】25DB-JP029",
+        "url": "https://www.c-labo-online.jp/product/356649",
+        "rawUrl": "https://www.c-labo-online.jp/product/356649",
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f79676f5f323564625f303031302e6a706700333230000074006669745f686569676874.jpg",
+        "price": 2480,
+        "inStock": true,
+        "shop": "カードラボ",
+        "reviewCount": null,
+        "reviewAverage": null
+      },
+      "label": "新着・予約開始",
+      "emoji": "🆕",
+      "score": 100,
+      "watchId": "yugioh",
+      "watchLabel": "遊戯王",
+      "detectedAt": "2026-11-28T20:48:58.759Z",
+      "post": {
+        "textWithLink": "🆕【新着・予約開始】遊戯王\n【遊戯】共命の翼ガルーラ【プリズマティックシークレット/融合】25DB-JP029\n¥2,480／カードラボ\nhttps://www.c-labo-online.jp/product/356649",
+        "textNoLink": "🆕【新着・予約開始】遊戯王\n【遊戯】共命の翼ガルーラ【プリズマティックシークレット/融合】25DB-JP029\n¥2,480／カードラボ\n🔗 詳細はプロフィールのリンクから",
+        "lenWithLink": 142,
+        "lenNoLink": 152,
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f79676f5f323564625f303031302e6a706700333230000074006669745f686569676874.jpg"
+      }
+    },
     {
       "type": "new",
       "item": {
@@ -8956,66 +9016,6 @@
         "lenWithLink": 113,
         "lenNoLink": 123,
         "image": "https://cdn.tower.jp/62/m/38/6292838.jpg"
-      }
-    },
-    {
-      "type": "new",
-      "item": {
-        "id": "tower:6766981",
-        "source": "tower",
-        "sourceLabel": "タワレコ",
-        "title": "ポケモンずかんドリル 小学4年生 小数・分数",
-        "url": "https://tower.jp/item/6766981",
-        "rawUrl": "https://tower.jp/item/6766981",
-        "image": "https://cdn.tower.jp/67/m/81/6766981.jpg",
-        "price": 0,
-        "inStock": false,
-        "shop": "タワーレコード",
-        "reviewCount": null,
-        "reviewAverage": null
-      },
-      "label": "新着・予約開始",
-      "emoji": "🆕",
-      "score": 100,
-      "watchId": "tower-goods",
-      "watchLabel": "限定盤・グッズ",
-      "detectedAt": "2026-10-01T00:45:46.981Z",
-      "post": {
-        "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\nポケモンずかんドリル 小学4年生 小数・分数\n価格未定／タワレコ\nhttps://tower.jp/item/6766981",
-        "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\nポケモンずかんドリル 小学4年生 小数・分数\n価格未定／タワレコ\n🔗 詳細はプロフィールのリンクから",
-        "lenWithLink": 119,
-        "lenNoLink": 129,
-        "image": "https://cdn.tower.jp/67/m/81/6766981.jpg"
-      }
-    },
-    {
-      "type": "new",
-      "item": {
-        "id": "tower:6851969",
-        "source": "tower",
-        "sourceLabel": "タワレコ",
-        "title": "ポケモンずかんドリル 小学3年生 文章題",
-        "url": "https://tower.jp/item/6851969",
-        "rawUrl": "https://tower.jp/item/6851969",
-        "image": "https://cdn.tower.jp/za/m/44/9784092536944.jpg",
-        "price": 0,
-        "inStock": false,
-        "shop": "タワーレコード",
-        "reviewCount": null,
-        "reviewAverage": null
-      },
-      "label": "新着・予約開始",
-      "emoji": "🆕",
-      "score": 100,
-      "watchId": "tower-goods",
-      "watchLabel": "限定盤・グッズ",
-      "detectedAt": "2026-10-01T00:45:46.981Z",
-      "post": {
-        "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\nポケモンずかんドリル 小学3年生 文章題\n価格未定／タワレコ\nhttps://tower.jp/item/6851969",
-        "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\nポケモンずかんドリル 小学3年生 文章題\n価格未定／タワレコ\n🔗 詳細はプロフィールのリンクから",
-        "lenWithLink": 115,
-        "lenNoLink": 125,
-        "image": "https://cdn.tower.jp/za/m/44/9784092536944.jpg"
       }
     }
   ]
