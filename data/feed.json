@@ -1,6 +1,37 @@
 {
-  "updatedAt": "2026-11-29T09:59:34.504Z",
+  "updatedAt": "2026-11-29T18:39:30.995Z",
   "events": [
+    {
+      "type": "pricedrop",
+      "item": {
+        "id": "clabo:294883",
+        "source": "clabo",
+        "sourceLabel": "カードラボ",
+        "title": "【遊戯】星杯の神子イヴ【クォーターセンチュリー/☆5】QCTB-JP043",
+        "url": "https://www.c-labo-online.jp/product/294883",
+        "rawUrl": "https://www.c-labo-online.jp/product/294883",
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f79676f5f716374625f303031372e6a70670033323000534f4c44204f55540074006669745f686569676874.jpg",
+        "price": 2180,
+        "inStock": false,
+        "shop": "カードラボ",
+        "reviewCount": null,
+        "reviewAverage": null
+      },
+      "label": "42%値下げ",
+      "emoji": "📉",
+      "score": 122.32804232804233,
+      "prevPrice": 3780,
+      "watchId": "yugioh",
+      "watchLabel": "遊戯王",
+      "detectedAt": "2026-11-29T18:39:27.111Z",
+      "post": {
+        "textWithLink": "📉【42%値下げ】遊戯王\n【遊戯】星杯の神子イヴ【クォーターセンチュリー/☆5】QCTB-JP043\n¥3,780 → ¥2,180／カードラボ\nhttps://www.c-labo-online.jp/product/294883",
+        "textNoLink": "📉【42%値下げ】遊戯王\n【遊戯】星杯の神子イヴ【クォーターセンチュリー/☆5】QCTB-JP043\n¥3,780 → ¥2,180／カードラボ\n🔗 詳細はプロフィールのリンクから",
+        "lenWithLink": 139,
+        "lenNoLink": 149,
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f79676f5f716374625f303031372e6a70670033323000534f4c44204f55540074006669745f686569676874.jpg"
+      }
+    },
     {
       "type": "restock",
       "item": {
@@ -8986,36 +9017,6 @@
         "lenWithLink": 135,
         "lenNoLink": 145,
         "image": "https://cdn.tower.jp/66/m/60/6636760.jpg"
-      }
-    },
-    {
-      "type": "new",
-      "item": {
-        "id": "tower:7960360",
-        "source": "tower",
-        "sourceLabel": "タワレコ",
-        "title": "ポケモンずかんドリル 小学1年生 総復習ドリル",
-        "url": "https://tower.jp/item/7960360",
-        "rawUrl": "https://tower.jp/item/7960360",
-        "image": "https://cdn.tower.jp/79/m/60/7960360.jpg",
-        "price": 0,
-        "inStock": false,
-        "shop": "タワーレコード",
-        "reviewCount": null,
-        "reviewAverage": null
-      },
-      "label": "新着・予約開始",
-      "emoji": "🆕",
-      "score": 100,
-      "watchId": "tower-goods",
-      "watchLabel": "限定盤・グッズ",
-      "detectedAt": "2026-10-01T00:45:46.981Z",
-      "post": {
-        "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\nポケモンずかんドリル 小学1年生 総復習ドリル\n価格未定／タワレコ\nhttps://tower.jp/item/7960360",
-        "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\nポケモンずかんドリル 小学1年生 総復習ドリル\n価格未定／タワレコ\n🔗 詳細はプロフィールのリンクから",
-        "lenWithLink": 121,
-        "lenNoLink": 131,
-        "image": "https://cdn.tower.jp/79/m/60/7960360.jpg"
       }
     }
   ]

@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "clabo:294883:pricedrop",
+      "detectedAt": "2026-11-29T18:39:27.111Z",
+      "watchLabel": "遊戯王",
+      "label": "42%値下げ",
+      "emoji": "📉",
+      "title": "【遊戯】星杯の神子イヴ【クォーターセンチュリー/☆5】QCTB-JP043",
+      "url": "https://www.c-labo-online.jp/product/294883",
+      "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f79676f5f716374625f303031372e6a70670033323000534f4c44204f55540074006669745f686569676874.jpg",
+      "price": 2180,
+      "sourceLabel": "カードラボ",
+      "textWithLink": "📉【42%値下げ】遊戯王\n【遊戯】星杯の神子イヴ【クォーターセンチュリー/☆5】QCTB-JP043\n¥3,780 → ¥2,180／カードラボ\nhttps://www.c-labo-online.jp/product/294883",
+      "textNoLink": "📉【42%値下げ】遊戯王\n【遊戯】星杯の神子イヴ【クォーターセンチュリー/☆5】QCTB-JP043\n¥3,780 → ¥2,180／カードラボ\n🔗 詳細はプロフィールのリンクから",
+      "posted": {}
+    },
+    {
       "id": "clabo:356628:new",
       "detectedAt": "2026-11-29T01:56:28.583Z",
       "watchLabel": "遊戯王",
@@ -1483,21 +1498,6 @@
       "sourceLabel": "カードラボ",
       "textWithLink": "🆕【新着・予約開始】遊戯王\n【遊戯】星杯の神子イヴ【クォーターセンチュリー/☆5】QCTB-JP043\n¥2,180／カードラボ\nhttps://www.c-labo-online.jp/product/295010",
       "textNoLink": "🆕【新着・予約開始】遊戯王\n【遊戯】星杯の神子イヴ【クォーターセンチュリー/☆5】QCTB-JP043\n¥2,180／カードラボ\n🔗 詳細はプロフィールのリンクから",
-      "posted": {}
-    },
-    {
-      "id": "tower:8064522:restock",
-      "detectedAt": "2026-10-22T10:30:06.150Z",
-      "watchLabel": "限定盤・グッズ",
-      "label": "在庫復活",
-      "emoji": "🔥",
-      "title": "よだか [Blu-ray Disc+フォトブック+グッズ]＜初回限定盤＞",
-      "url": "https://tower.jp/item/8064522",
-      "image": "https://cdn.tower.jp/za/m/3W/zaP5_G3935553W.JPG",
-      "price": 11000,
-      "sourceLabel": "タワレコ",
-      "textWithLink": "🔥【在庫復活】限定盤・グッズ\nよだか [Blu-ray Disc+フォトブック+グッズ]＜初回限定盤＞\n¥11,000／タワレコ\nhttps://tower.jp/item/8064522",
-      "textNoLink": "🔥【在庫復活】限定盤・グッズ\nよだか [Blu-ray Disc+フォトブック+グッズ]＜初回限定盤＞\n¥11,000／タワレコ\n🔗 詳細はプロフィールのリンクから",
       "posted": {}
     }
   ]
