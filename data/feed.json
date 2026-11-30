@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-11-30T10:23:28.671Z",
+  "updatedAt": "2026-11-30T23:36:29.541Z",
   "events": [
+    {
+      "type": "restock",
+      "item": {
+        "id": "clabo:350756",
+        "source": "clabo",
+        "sourceLabel": "カードラボ",
+        "title": "[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]",
+        "url": "https://www.c-labo-online.jp/product/350756",
+        "rawUrl": "https://www.c-labo-online.jp/product/350756",
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f32303235303830365f6363623162632e6a706700333230000074006669745f686569676874.jpg",
+        "price": 5808,
+        "inStock": true,
+        "shop": "カードラボ",
+        "reviewCount": null,
+        "reviewAverage": null
+      },
+      "label": "在庫復活",
+      "emoji": "🔥",
+      "score": 120,
+      "watchId": "gundam-cg",
+      "watchLabel": "ガンダムカードゲーム",
+      "detectedAt": "2026-11-30T23:36:04.889Z",
+      "post": {
+        "textWithLink": "🔥【在庫復活】ガンダムカードゲーム\n[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]\n¥5,808／カードラボ\nhttps://www.c-labo-online.jp/product/350756",
+        "textNoLink": "🔥【在庫復活】ガンダムカードゲーム\n[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]\n¥5,808／カードラボ\n🔗 詳細はプロフィールのリンクから",
+        "lenWithLink": 176,
+        "lenNoLink": 186,
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f32303235303830365f6363623162632e6a706700333230000074006669745f686569676874.jpg"
+      }
+    },
     {
       "type": "restock",
       "item": {
@@ -8987,36 +9017,6 @@
         "lenWithLink": 96,
         "lenNoLink": 106,
         "image": "https://cdn.tower.jp/58/m/05/5813205.jpg"
-      }
-    },
-    {
-      "type": "new",
-      "item": {
-        "id": "tower:8046102",
-        "source": "tower",
-        "sourceLabel": "タワレコ",
-        "title": "ポケモン サイエンスブック ほのお ろうそく、火山、太陽まで 炎のパワーを大解剖!",
-        "url": "https://tower.jp/item/8046102",
-        "rawUrl": "https://tower.jp/item/8046102",
-        "image": "https://cdn.tower.jp/80/m/02/8046102.jpg",
-        "price": 0,
-        "inStock": false,
-        "shop": "タワーレコード",
-        "reviewCount": null,
-        "reviewAverage": null
-      },
-      "label": "新着・予約開始",
-      "emoji": "🆕",
-      "score": 100,
-      "watchId": "tower-goods",
-      "watchLabel": "限定盤・グッズ",
-      "detectedAt": "2026-10-01T00:45:46.981Z",
-      "post": {
-        "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\nポケモン サイエンスブック ほのお ろうそく、火山、太陽まで 炎のパワーを大解剖!\n価格未定／タワレコ\nhttps://tower.jp/item/8046102",
-        "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\nポケモン サイエンスブック ほのお ろうそく、火山、太陽まで 炎のパワーを大解剖!\n価格未定／タワレコ\n🔗 詳細はプロフィールのリンクから",
-        "lenWithLink": 155,
-        "lenNoLink": 165,
-        "image": "https://cdn.tower.jp/80/m/02/8046102.jpg"
       }
     }
   ]
