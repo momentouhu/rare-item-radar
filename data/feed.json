@@ -1,6 +1,97 @@
 {
-  "updatedAt": "2026-12-01T14:55:06.252Z",
+  "updatedAt": "2026-12-02T12:59:22.632Z",
   "events": [
+    {
+      "type": "restock",
+      "item": {
+        "id": "clabo:339521",
+        "source": "clabo",
+        "sourceLabel": "カードラボ",
+        "title": "[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]",
+        "url": "https://www.c-labo-online.jp/product/339521",
+        "rawUrl": "https://www.c-labo-online.jp/product/339521",
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f32303235303830365f6363623162632e6a706700333230000074006669745f686569676874.jpg",
+        "price": 5808,
+        "inStock": true,
+        "shop": "カードラボ",
+        "reviewCount": null,
+        "reviewAverage": null
+      },
+      "label": "在庫復活",
+      "emoji": "🔥",
+      "score": 120,
+      "watchId": "gundam-cg",
+      "watchLabel": "ガンダムカードゲーム",
+      "detectedAt": "2026-12-02T12:58:49.063Z",
+      "post": {
+        "textWithLink": "🔥【在庫復活】ガンダムカードゲーム\n[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]\n¥5,808／カードラボ\nhttps://www.c-labo-online.jp/product/339521",
+        "textNoLink": "🔥【在庫復活】ガンダムカードゲーム\n[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]\n¥5,808／カードラボ\n🔗 詳細はプロフィールのリンクから",
+        "lenWithLink": 176,
+        "lenNoLink": 186,
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f32303235303830365f6363623162632e6a706700333230000074006669745f686569676874.jpg"
+      }
+    },
+    {
+      "type": "pricedrop",
+      "item": {
+        "id": "clabo:294911",
+        "source": "clabo",
+        "sourceLabel": "カードラボ",
+        "title": "【遊戯】星杯の神子イヴ【クォーターセンチュリー/☆5】QCTB-JP043",
+        "url": "https://www.c-labo-online.jp/product/294911",
+        "rawUrl": "https://www.c-labo-online.jp/product/294911",
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f79676f5f716374625f303031372e6a70670033323000534f4c44204f55540074006669745f686569676874.jpg",
+        "price": 2180,
+        "inStock": false,
+        "shop": "カードラボ",
+        "reviewCount": null,
+        "reviewAverage": null
+      },
+      "label": "22%値下げ",
+      "emoji": "📉",
+      "score": 101.58273381294964,
+      "prevPrice": 2780,
+      "watchId": "yugioh",
+      "watchLabel": "遊戯王",
+      "detectedAt": "2026-12-02T12:59:09.082Z",
+      "post": {
+        "textWithLink": "📉【22%値下げ】遊戯王\n【遊戯】星杯の神子イヴ【クォーターセンチュリー/☆5】QCTB-JP043\n¥2,780 → ¥2,180／カードラボ\nhttps://www.c-labo-online.jp/product/294911",
+        "textNoLink": "📉【22%値下げ】遊戯王\n【遊戯】星杯の神子イヴ【クォーターセンチュリー/☆5】QCTB-JP043\n¥2,780 → ¥2,180／カードラボ\n🔗 詳細はプロフィールのリンクから",
+        "lenWithLink": 139,
+        "lenNoLink": 149,
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f79676f5f716374625f303031372e6a70670033323000534f4c44204f55540074006669745f686569676874.jpg"
+      }
+    },
+    {
+      "type": "new",
+      "item": {
+        "id": "clabo:294952",
+        "source": "clabo",
+        "sourceLabel": "カードラボ",
+        "title": "【遊戯】オルフェゴール・ガラテアi【クォーターセンチュリー/リンク-1】QCTB-JP033",
+        "url": "https://www.c-labo-online.jp/product/294952",
+        "rawUrl": "https://www.c-labo-online.jp/product/294952",
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f79676f5f716374625f303030352e6a70670033323000534f4c44204f55540074006669745f686569676874.jpg",
+        "price": 2780,
+        "inStock": false,
+        "shop": "カードラボ",
+        "reviewCount": null,
+        "reviewAverage": null
+      },
+      "label": "新着・予約開始",
+      "emoji": "🆕",
+      "score": 100,
+      "watchId": "yugioh",
+      "watchLabel": "遊戯王",
+      "detectedAt": "2026-12-02T12:59:09.082Z",
+      "post": {
+        "textWithLink": "🆕【新着・予約開始】遊戯王\n【遊戯】オルフェゴール・ガラテアi【クォーターセンチュリー/リンク-1】QCTB-JP033\n¥2,780／カードラボ\nhttps://www.c-labo-online.jp/product/294952",
+        "textNoLink": "🆕【新着・予約開始】遊戯王\n【遊戯】オルフェゴール・ガラテアi【クォーターセンチュリー/リンク-1】QCTB-JP033\n¥2,780／カードラボ\n🔗 詳細はプロフィールのリンクから",
+        "lenWithLink": 149,
+        "lenNoLink": 159,
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f79676f5f716374625f303030352e6a70670033323000534f4c44204f55540074006669745f686569676874.jpg"
+      }
+    },
     {
       "type": "restock",
       "item": {
@@ -8927,96 +9018,6 @@
         "lenWithLink": 94,
         "lenNoLink": 104,
         "image": "https://cdn.tower.jp/za/m/66/9784092274266.jpg"
-      }
-    },
-    {
-      "type": "new",
-      "item": {
-        "id": "tower:5305434",
-        "source": "tower",
-        "sourceLabel": "タワレコ",
-        "title": "ポケモンTVアニメ主題歌 BEST 2019-2022＜通常盤＞",
-        "url": "https://tower.jp/item/5305434",
-        "rawUrl": "https://tower.jp/item/5305434",
-        "image": "https://cdn.tower.jp/za/m/8W/zaP5_G3748738W.JPG",
-        "price": 0,
-        "inStock": false,
-        "shop": "タワーレコード",
-        "reviewCount": null,
-        "reviewAverage": null
-      },
-      "label": "新着・予約開始",
-      "emoji": "🆕",
-      "score": 100,
-      "watchId": "tower-goods",
-      "watchLabel": "限定盤・グッズ",
-      "detectedAt": "2026-10-01T00:45:46.980Z",
-      "post": {
-        "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\nポケモンTVアニメ主題歌 BEST 2019-2022＜通常盤＞\n価格未定／タワレコ\nhttps://tower.jp/item/5305434",
-        "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\nポケモンTVアニメ主題歌 BEST 2019-2022＜通常盤＞\n価格未定／タワレコ\n🔗 詳細はプロフィールのリンクから",
-        "lenWithLink": 125,
-        "lenNoLink": 135,
-        "image": "https://cdn.tower.jp/za/m/8W/zaP5_G3748738W.JPG"
-      }
-    },
-    {
-      "type": "new",
-      "item": {
-        "id": "tower:6273710",
-        "source": "tower",
-        "sourceLabel": "タワレコ",
-        "title": "ポケットモンスター スカーレット・バイオレット ゼロの秘宝 オフィシャルファンブック ワンダーライフスペシャル",
-        "url": "https://tower.jp/item/6273710",
-        "rawUrl": "https://tower.jp/item/6273710",
-        "image": "https://cdn.tower.jp/62/m/10/6273710.jpg",
-        "price": 0,
-        "inStock": false,
-        "shop": "タワーレコード",
-        "reviewCount": null,
-        "reviewAverage": null
-      },
-      "label": "新着・予約開始",
-      "emoji": "🆕",
-      "score": 100,
-      "watchId": "tower-goods",
-      "watchLabel": "限定盤・グッズ",
-      "detectedAt": "2026-10-01T00:45:46.981Z",
-      "post": {
-        "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\nポケットモンスター スカーレット・バイオレット ゼロの秘宝 オフィシャルファンブック ワンダーライフスペシャル\n価格未定／タワレコ\nhttps://tower.jp/item/6273710",
-        "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\nポケットモンスター スカーレット・バイオレット ゼロの秘宝 オフィシャルファンブック ワンダーライフスペシャル\n価格未定／タワレコ\n🔗 詳細はプロフィールのリンクから",
-        "lenWithLink": 184,
-        "lenNoLink": 194,
-        "image": "https://cdn.tower.jp/62/m/10/6273710.jpg"
-      }
-    },
-    {
-      "type": "new",
-      "item": {
-        "id": "tower:8046103",
-        "source": "tower",
-        "sourceLabel": "タワレコ",
-        "title": "ポケモン サイエンスブック くさ 草、花、タネ、森…植物の不思議を解き明かす!",
-        "url": "https://tower.jp/item/8046103",
-        "rawUrl": "https://tower.jp/item/8046103",
-        "image": "https://cdn.tower.jp/80/m/03/8046103.jpg",
-        "price": 0,
-        "inStock": false,
-        "shop": "タワーレコード",
-        "reviewCount": null,
-        "reviewAverage": null
-      },
-      "label": "新着・予約開始",
-      "emoji": "🆕",
-      "score": 100,
-      "watchId": "tower-goods",
-      "watchLabel": "限定盤・グッズ",
-      "detectedAt": "2026-10-01T00:45:46.981Z",
-      "post": {
-        "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\nポケモン サイエンスブック くさ 草、花、タネ、森…植物の不思議を解き明かす!\n価格未定／タワレコ\nhttps://tower.jp/item/8046103",
-        "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\nポケモン サイエンスブック くさ 草、花、タネ、森…植物の不思議を解き明かす!\n価格未定／タワレコ\n🔗 詳細はプロフィールのリンクから",
-        "lenWithLink": 152,
-        "lenNoLink": 162,
-        "image": "https://cdn.tower.jp/80/m/03/8046103.jpg"
       }
     }
   ]
