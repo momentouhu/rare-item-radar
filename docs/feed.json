@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-04T17:48:20.733Z",
+  "updatedAt": "2026-12-05T00:45:18.582Z",
   "events": [
+    {
+      "type": "restock",
+      "item": {
+        "id": "clabo:350756",
+        "source": "clabo",
+        "sourceLabel": "カードラボ",
+        "title": "[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]",
+        "url": "https://www.c-labo-online.jp/product/350756",
+        "rawUrl": "https://www.c-labo-online.jp/product/350756",
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f32303235303830365f6363623162632e6a706700333230000074006669745f686569676874.jpg",
+        "price": 5808,
+        "inStock": true,
+        "shop": "カードラボ",
+        "reviewCount": null,
+        "reviewAverage": null
+      },
+      "label": "在庫復活",
+      "emoji": "🔥",
+      "score": 120,
+      "watchId": "gundam-cg",
+      "watchLabel": "ガンダムカードゲーム",
+      "detectedAt": "2026-12-05T00:44:55.193Z",
+      "post": {
+        "textWithLink": "🔥【在庫復活】ガンダムカードゲーム\n[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]\n¥5,808／カードラボ\nhttps://www.c-labo-online.jp/product/350756",
+        "textNoLink": "🔥【在庫復活】ガンダムカードゲーム\n[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]\n¥5,808／カードラボ\n🔗 詳細はプロフィールのリンクから",
+        "lenWithLink": 176,
+        "lenNoLink": 186,
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f32303235303830365f6363623162632e6a706700333230000074006669745f686569676874.jpg"
+      }
+    },
     {
       "type": "restock",
       "item": {
@@ -8988,36 +9018,6 @@
         "lenWithLink": 136,
         "lenNoLink": 146,
         "image": "https://cdn.tower.jp/za/m/2W/P2_H2092072W.JPG"
-      }
-    },
-    {
-      "type": "restock",
-      "item": {
-        "id": "tower:3720681",
-        "source": "tower",
-        "sourceLabel": "タワレコ",
-        "title": "ニンテンドー3DS ポケモン オメガルビー・アルファサファイア スーパーミュージックコンプリート",
-        "url": "https://tower.jp/item/3720681",
-        "rawUrl": "https://tower.jp/item/3720681",
-        "image": "https://cdn.tower.jp/za/m/0W/zaP5_J1000650W.JPG",
-        "price": 3300,
-        "inStock": true,
-        "shop": "タワーレコード",
-        "reviewCount": null,
-        "reviewAverage": null
-      },
-      "label": "在庫復活",
-      "emoji": "🔥",
-      "score": 120,
-      "watchId": "tower-goods",
-      "watchLabel": "限定盤・グッズ",
-      "detectedAt": "2026-10-01T06:59:50.975Z",
-      "post": {
-        "textWithLink": "🔥【在庫復活】限定盤・グッズ\nニンテンドー3DS ポケモン オメガルビー・アルファサファイア スーパーミュージックコンプリート\n¥3,300／タワレコ\nhttps://tower.jp/item/3720681",
-        "textNoLink": "🔥【在庫復活】限定盤・グッズ\nニンテンドー3DS ポケモン オメガルビー・アルファサファイア スーパーミュージックコンプリート\n¥3,300／タワレコ\n🔗 詳細はプロフィールのリンクから",
-        "lenWithLink": 161,
-        "lenNoLink": 171,
-        "image": "https://cdn.tower.jp/za/m/0W/zaP5_J1000650W.JPG"
       }
     }
   ]
