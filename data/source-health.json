@@ -1,38 +1,38 @@
 {
   "sevennet": {
     "consecutiveEmpty": 0,
-    "lastOkAt": "2026-12-06T15:55:59.263Z",
+    "lastOkAt": "2026-12-06T22:42:18.245Z",
     "lastError": null,
-    "lastRunAt": "2026-12-06T15:55:59.263Z"
+    "lastRunAt": "2026-12-06T22:42:18.245Z"
   },
   "surugaya": {
     "consecutiveEmpty": 0,
     "lastOkAt": null,
     "lastError": "HTTP 403",
-    "lastRunAt": "2026-12-06T15:55:59.264Z"
+    "lastRunAt": "2026-12-06T22:42:18.245Z"
   },
   "hobbysearch": {
     "consecutiveEmpty": 0,
     "lastOkAt": "2026-10-28T17:20:59.637Z",
     "lastError": "HTTP 403",
-    "lastRunAt": "2026-12-06T15:55:59.265Z"
+    "lastRunAt": "2026-12-06T22:42:18.246Z"
   },
   "tower": {
     "consecutiveEmpty": 0,
     "lastOkAt": "2026-11-06T03:36:07.411Z",
     "lastError": "HTTP 403",
-    "lastRunAt": "2026-12-06T15:55:59.265Z"
+    "lastRunAt": "2026-12-06T22:42:18.246Z"
   },
   "clabo": {
     "consecutiveEmpty": 0,
-    "lastOkAt": "2026-12-06T15:55:59.264Z",
+    "lastOkAt": "2026-12-06T22:42:18.246Z",
     "lastError": null,
-    "lastRunAt": "2026-12-06T15:55:59.264Z"
+    "lastRunAt": "2026-12-06T22:42:18.246Z"
   },
   "hareruya2": {
-    "consecutiveEmpty": 13,
+    "consecutiveEmpty": 14,
     "lastOkAt": "2026-11-30T01:12:16.941Z",
     "lastError": null,
-    "lastRunAt": "2026-12-06T15:55:59.264Z"
+    "lastRunAt": "2026-12-06T22:42:18.246Z"
   }
 }
