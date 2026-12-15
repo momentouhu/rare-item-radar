@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "sevennet:2190056084:new",
+      "detectedAt": "2026-12-15T12:59:12.208Z",
+      "watchLabel": "ゲーム機・限定版",
+      "label": "新着・予約開始",
+      "emoji": "🆕",
+      "title": "Nintendo Switch 2 （日本語・国内専用） The Duskbloods Limited Edition",
+      "url": "https://7net.omni7.jp/detail/2190056084.html",
+      "image": "https://7net.omni7.jp/dw/image/v2/BLHS_PRD/on/demandware.static/-/Sites-goodsGame-m-catalog/ja_JP/dw639aa1b8/033022/4902370554687.jpg?sw=640",
+      "price": 62979,
+      "sourceLabel": "セブンネット",
+      "textWithLink": "🆕【新着・予約開始】ゲーム機・限定版\nNintendo Switch 2 （日本語・国内専用） The Duskbloods Limited Edition\n¥62,979／セブンネット\nhttps://7net.omni7.jp/detail/2190056084.html",
+      "textNoLink": "🆕【新着・予約開始】ゲーム機・限定版\nNintendo Switch 2 （日本語・国内専用） The Duskbloods Limited Edition\n¥62,979／セブンネット\n🔗 詳細はプロフィールのリンクから",
+      "posted": {}
+    },
+    {
       "id": "clabo:295000:new",
       "detectedAt": "2026-12-14T01:17:16.835Z",
       "watchLabel": "遊戯王",
@@ -1483,21 +1498,6 @@
       "sourceLabel": "カードラボ",
       "textWithLink": "🆕【新着・予約開始】マジック：ザ・ギャザリング\n【 予約 】[新品ボックス] マジック ： ザ ・ギャ ザ リング 『スター・トレック』 - コレクター・ブースター 日本語版(1 BOX =1…\n¥55,440／カードラボ\nhttps://www.c-labo-online.jp/product/415216\n#MTG",
       "textNoLink": "🆕【新着・予約開始】マジック：ザ・ギャザリング\n【 予約 】[新品ボックス] マジック ： ザ ・ギャ ザ リング 『スター・トレック』 - コレクター・ブースター 日本語版(1 BOX =1…\n¥55,440／カードラボ\n🔗 詳細はプロフィールのリンクから\n#MTG",
-      "posted": {}
-    },
-    {
-      "id": "clabo:418062:new",
-      "detectedAt": "2026-10-26T06:53:46.189Z",
-      "watchLabel": "マジック：ザ・ギャザリング",
-      "label": "新着・予約開始",
-      "emoji": "🆕",
-      "title": "【 予約 】[新品ボックス] マジック ： ザ ・ギャ ザ リング 『スター・トレック』 - プレイ・ブースター 日本語版(1 BOX =30パック) [2611/13]",
-      "url": "https://www.c-labo-online.jp/product/418062",
-      "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f32303236313032365f3137396231662e706e6700333230000074006669745f686569676874.jpg",
-      "price": 21000,
-      "sourceLabel": "カードラボ",
-      "textWithLink": "🆕【新着・予約開始】マジック：ザ・ギャザリング\n【 予約 】[新品ボックス] マジック ： ザ ・ギャ ザ リング 『スター・トレック』 - プレイ・ブースター 日本語版(1 BOX =30パ…\n¥21,000／カードラボ\nhttps://www.c-labo-online.jp/product/418062\n#MTG",
-      "textNoLink": "🆕【新着・予約開始】マジック：ザ・ギャザリング\n【 予約 】[新品ボックス] マジック ： ザ ・ギャ ザ リング 『スター・トレック』 - プレイ・ブースター 日本語版(1 BOX =30パ…\n¥21,000／カードラボ\n🔗 詳細はプロフィールのリンクから\n#MTG",
       "posted": {}
     }
   ]
