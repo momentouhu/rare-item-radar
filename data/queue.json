@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "clabo:294937:new",
+      "detectedAt": "2026-12-20T20:33:06.083Z",
+      "watchLabel": "遊戯王",
+      "label": "新着・予約開始",
+      "emoji": "🆕",
+      "title": "【遊戯】星杯の神子イヴ【クォーターセンチュリー/☆5】QCTB-JP043",
+      "url": "https://www.c-labo-online.jp/product/294937",
+      "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f79676f5f716374625f303031372e6a70670033323000534f4c44204f55540074006669745f686569676874.jpg",
+      "price": 2180,
+      "sourceLabel": "カードラボ",
+      "textWithLink": "🆕【新着・予約開始】遊戯王\n【遊戯】星杯の神子イヴ【クォーターセンチュリー/☆5】QCTB-JP043\n¥2,180／カードラボ\nhttps://www.c-labo-online.jp/product/294937",
+      "textNoLink": "🆕【新着・予約開始】遊戯王\n【遊戯】星杯の神子イヴ【クォーターセンチュリー/☆5】QCTB-JP043\n¥2,180／カードラボ\n🔗 詳細はプロフィールのリンクから",
+      "posted": {}
+    },
+    {
       "id": "clabo:294905:restock",
       "detectedAt": "2026-12-19T21:37:54.280Z",
       "watchLabel": "遊戯王",
@@ -1483,21 +1498,6 @@
       "sourceLabel": "タワレコ",
       "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\n恋愛小説5-my white days＜初回限定盤＞\n¥4,620／タワレコ\nhttps://tower.jp/item/8158276",
       "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\n恋愛小説5-my white days＜初回限定盤＞\n¥4,620／タワレコ\n🔗 詳細はプロフィールのリンクから",
-      "posted": {}
-    },
-    {
-      "id": "tower:8154728:new",
-      "detectedAt": "2026-10-27T15:52:20.409Z",
-      "watchLabel": "限定盤・グッズ",
-      "label": "新着・予約開始",
-      "emoji": "🆕",
-      "title": "Emotion [CD+Blu-ray Disc]＜初回限定盤A＞",
-      "url": "https://tower.jp/item/8154728",
-      "image": "https://cdn.tower.jp/za/m/0W/zaP5_G3943090W.JPG",
-      "price": 2130,
-      "sourceLabel": "タワレコ",
-      "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\nEmotion [CD+Blu-ray Disc]＜初回限定盤A＞\n¥2,130／タワレコ\nhttps://tower.jp/item/8154728",
-      "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\nEmotion [CD+Blu-ray Disc]＜初回限定盤A＞\n¥2,130／タワレコ\n🔗 詳細はプロフィールのリンクから",
       "posted": {}
     }
   ]
