@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-23T18:06:46.705Z",
+  "updatedAt": "2026-12-23T23:25:52.613Z",
   "events": [
+    {
+      "type": "restock",
+      "item": {
+        "id": "clabo:378688",
+        "source": "clabo",
+        "sourceLabel": "カードラボ",
+        "title": "[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]",
+        "url": "https://www.c-labo-online.jp/product/378688",
+        "rawUrl": "https://www.c-labo-online.jp/product/378688",
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f32303235303830365f6363623162632e6a706700333230000074006669745f686569676874.jpg",
+        "price": 5808,
+        "inStock": true,
+        "shop": "カードラボ",
+        "reviewCount": null,
+        "reviewAverage": null
+      },
+      "label": "在庫復活",
+      "emoji": "🔥",
+      "score": 120,
+      "watchId": "gundam-cg",
+      "watchLabel": "ガンダムカードゲーム",
+      "detectedAt": "2026-12-23T23:25:29.583Z",
+      "post": {
+        "textWithLink": "🔥【在庫復活】ガンダムカードゲーム\n[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]\n¥5,808／カードラボ\nhttps://www.c-labo-online.jp/product/378688",
+        "textNoLink": "🔥【在庫復活】ガンダムカードゲーム\n[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]\n¥5,808／カードラボ\n🔗 詳細はプロフィールのリンクから",
+        "lenWithLink": 176,
+        "lenNoLink": 186,
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f32303235303830365f6363623162632e6a706700333230000074006669745f686569676874.jpg"
+      }
+    },
     {
       "type": "restock",
       "item": {
@@ -8989,37 +9019,6 @@
         "lenWithLink": 140,
         "lenNoLink": 150,
         "image": ""
-      }
-    },
-    {
-      "type": "new",
-      "item": {
-        "id": "hareruya2:10208000835904",
-        "source": "hareruya2",
-        "sourceLabel": "晴れる屋2",
-        "title": "【抽選販売】【MEGA】拡張パック「ストームエメラルダ」(1BOX)",
-        "url": "https://www.hareruya2.com/products/10208000835904",
-        "rawUrl": "https://www.hareruya2.com/products/10208000835904",
-        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/mega1box-2-1053452.webp?v=1786945506",
-        "price": 6000,
-        "inStock": true,
-        "shop": "晴れる屋2",
-        "reviewCount": null,
-        "reviewAverage": null,
-        "releaseDate": "2026-10-05T11:03:04+09:00"
-      },
-      "label": "新着・予約開始",
-      "emoji": "🆕",
-      "score": 100,
-      "watchId": "pokemon",
-      "watchLabel": "ポケモンカード（広め）",
-      "detectedAt": "2026-10-05T06:37:04.939Z",
-      "post": {
-        "textWithLink": "🆕【新着・予約開始】ポケモンカード（広め）\n【抽選販売】【MEGA】拡張パック「ストームエメラルダ」(1BOX)\n¥6,000／晴れる屋2\nhttps://www.hareruya2.com/products/10208000835904\n#ポケカ #ポケモンカード",
-        "textNoLink": "🆕【新着・予約開始】ポケモンカード（広め）\n【抽選販売】【MEGA】拡張パック「ストームエメラルダ」(1BOX)\n¥6,000／晴れる屋2\n🔗 詳細はプロフィールのリンクから\n#ポケカ #ポケモンカード",
-        "lenWithLink": 168,
-        "lenNoLink": 178,
-        "image": "https://cdn.shopify.com/s/files/1/0763/0536/7360/files/mega1box-2-1053452.webp?v=1786945506"
       }
     }
   ]
