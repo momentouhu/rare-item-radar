@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-12-23T23:25:52.613Z",
+  "updatedAt": "2026-12-24T03:38:05.325Z",
   "events": [
+    {
+      "type": "pricedrop",
+      "item": {
+        "id": "clabo:294904",
+        "source": "clabo",
+        "sourceLabel": "カードラボ",
+        "title": "【遊戯】星杯の神子イヴ【クォーターセンチュリー/☆5】QCTB-JP043",
+        "url": "https://www.c-labo-online.jp/product/294904",
+        "rawUrl": "https://www.c-labo-online.jp/product/294904",
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f79676f5f716374625f303031372e6a70670033323000534f4c44204f55540074006669745f686569676874.jpg",
+        "price": 2180,
+        "inStock": false,
+        "shop": "カードラボ",
+        "reviewCount": null,
+        "reviewAverage": null
+      },
+      "label": "22%値下げ",
+      "emoji": "📉",
+      "score": 101.58273381294964,
+      "prevPrice": 2780,
+      "watchId": "yugioh",
+      "watchLabel": "遊戯王",
+      "detectedAt": "2026-12-24T03:38:01.724Z",
+      "post": {
+        "textWithLink": "📉【22%値下げ】遊戯王\n【遊戯】星杯の神子イヴ【クォーターセンチュリー/☆5】QCTB-JP043\n¥2,780 → ¥2,180／カードラボ\nhttps://www.c-labo-online.jp/product/294904",
+        "textNoLink": "📉【22%値下げ】遊戯王\n【遊戯】星杯の神子イヴ【クォーターセンチュリー/☆5】QCTB-JP043\n¥2,780 → ¥2,180／カードラボ\n🔗 詳細はプロフィールのリンクから",
+        "lenWithLink": 139,
+        "lenNoLink": 149,
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f79676f5f716374625f303031372e6a70670033323000534f4c44204f55540074006669745f686569676874.jpg"
+      }
+    },
+    {
+      "type": "new",
+      "item": {
+        "id": "clabo:294933",
+        "source": "clabo",
+        "sourceLabel": "カードラボ",
+        "title": "【遊戯】オルフェゴール・ガラテアi【クォーターセンチュリー/リンク-1】QCTB-JP033",
+        "url": "https://www.c-labo-online.jp/product/294933",
+        "rawUrl": "https://www.c-labo-online.jp/product/294933",
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f79676f5f716374625f303030352e6a70670033323000534f4c44204f55540074006669745f686569676874.jpg",
+        "price": 2780,
+        "inStock": false,
+        "shop": "カードラボ",
+        "reviewCount": null,
+        "reviewAverage": null
+      },
+      "label": "新着・予約開始",
+      "emoji": "🆕",
+      "score": 100,
+      "watchId": "yugioh",
+      "watchLabel": "遊戯王",
+      "detectedAt": "2026-12-24T03:38:01.753Z",
+      "post": {
+        "textWithLink": "🆕【新着・予約開始】遊戯王\n【遊戯】オルフェゴール・ガラテアi【クォーターセンチュリー/リンク-1】QCTB-JP033\n¥2,780／カードラボ\nhttps://www.c-labo-online.jp/product/294933",
+        "textNoLink": "🆕【新着・予約開始】遊戯王\n【遊戯】オルフェゴール・ガラテアi【クォーターセンチュリー/リンク-1】QCTB-JP033\n¥2,780／カードラボ\n🔗 詳細はプロフィールのリンクから",
+        "lenWithLink": 149,
+        "lenNoLink": 159,
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f79676f5f716374625f303030352e6a70670033323000534f4c44204f55540074006669745f686569676874.jpg"
+      }
+    },
     {
       "type": "restock",
       "item": {
@@ -8959,66 +9020,6 @@
         "lenWithLink": 161,
         "lenNoLink": 171,
         "image": "https://www.1999.co.jp/itbig07/10079254.jpg"
-      }
-    },
-    {
-      "type": "new",
-      "item": {
-        "id": "tower:8062087",
-        "source": "tower",
-        "sourceLabel": "タワレコ",
-        "title": "【イベント抽選権付】One day＜初回限定盤B＞",
-        "url": "https://tower.jp/item/8062087",
-        "rawUrl": "https://tower.jp/item/8062087",
-        "image": "https://cdn.tower.jp/za/m/47/2050269082147.jpg",
-        "price": 3300,
-        "inStock": true,
-        "shop": "タワーレコード",
-        "reviewCount": null,
-        "reviewAverage": null
-      },
-      "label": "新着・予約開始",
-      "emoji": "🆕",
-      "score": 100,
-      "watchId": "tower-goods",
-      "watchLabel": "限定盤・グッズ",
-      "detectedAt": "2026-10-05T15:40:48.515Z",
-      "post": {
-        "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\n【イベント抽選権付】One day＜初回限定盤B＞\n¥3,300／タワレコ\nhttps://tower.jp/item/8062087",
-        "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\n【イベント抽選権付】One day＜初回限定盤B＞\n¥3,300／タワレコ\n🔗 詳細はプロフィールのリンクから",
-        "lenWithLink": 119,
-        "lenNoLink": 129,
-        "image": "https://cdn.tower.jp/za/m/47/2050269082147.jpg"
-      }
-    },
-    {
-      "type": "new",
-      "item": {
-        "id": "tower:8159641",
-        "source": "tower",
-        "sourceLabel": "タワレコ",
-        "title": "《2形態/特典付セット》Rock & Roll Pretty ＜初回限定盤B+通常盤＞",
-        "url": "https://tower.jp/item/8159641",
-        "rawUrl": "https://tower.jp/item/8159641",
-        "image": "",
-        "price": 3300,
-        "inStock": true,
-        "shop": "タワーレコード",
-        "reviewCount": null,
-        "reviewAverage": null
-      },
-      "label": "新着・予約開始",
-      "emoji": "🆕",
-      "score": 100,
-      "watchId": "tower-goods",
-      "watchLabel": "限定盤・グッズ",
-      "detectedAt": "2026-10-05T15:40:48.516Z",
-      "post": {
-        "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\n《2形態/特典付セット》Rock & Roll Pretty ＜初回限定盤B+通常盤＞\n¥3,300／タワレコ\nhttps://tower.jp/item/8159641",
-        "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\n《2形態/特典付セット》Rock & Roll Pretty ＜初回限定盤B+通常盤＞\n¥3,300／タワレコ\n🔗 詳細はプロフィールのリンクから",
-        "lenWithLink": 140,
-        "lenNoLink": 150,
-        "image": ""
       }
     }
   ]
