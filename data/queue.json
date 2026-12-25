@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "id": "sevennet:2190052484:restock",
+      "detectedAt": "2026-12-25T10:00:10.070Z",
+      "watchLabel": "ゲーム機・限定版",
+      "label": "在庫復活",
+      "emoji": "🔥",
+      "title": "Nintendo Switch 2（日本語・国内専用） 選べるソフト セット(マリオカート ワールド/Nintendo Switch Sports Resort/トモダチコレクション わくわく生活)",
+      "url": "https://7net.omni7.jp/detail/2190052484.html",
+      "image": "https://7net.omni7.jp/dw/image/v2/BLHS_PRD/on/demandware.static/-/Sites-goodsGame-m-catalog/ja_JP/dw56df53f0/033022/4902370555257.jpg?sw=640",
+      "price": 63980,
+      "sourceLabel": "セブンネット",
+      "textWithLink": "🔥【在庫復活】ゲーム機・限定版\nNintendo Switch 2（日本語・国内専用） 選べるソフト セット(マリオカート ワールド/Nintendo Switch Sports Resort/トモダチコ…\n¥63,980／セブンネット\nhttps://7net.omni7.jp/detail/2190052484.html",
+      "textNoLink": "🔥【在庫復活】ゲーム機・限定版\nNintendo Switch 2（日本語・国内専用） 選べるソフト セット(マリオカート ワールド/Nintendo Switch Sports Resort/トモダチコ…\n¥63,980／セブンネット\n🔗 詳細はプロフィールのリンクから",
+      "posted": {}
+    },
+    {
+      "id": "sevennet:2110666045:restock",
+      "detectedAt": "2026-12-25T10:00:09.978Z",
+      "watchLabel": "ゲーム機・限定版",
+      "label": "在庫復活",
+      "emoji": "🔥",
+      "title": "Nintendo Switch 2（日本語・国内専用）",
+      "url": "https://7net.omni7.jp/detail/2110666045.html",
+      "image": "https://7net.omni7.jp/dw/image/v2/BLHS_PRD/on/demandware.static/-/Sites-goodsGame-m-catalog/ja_JP/dw2d00bf15/033022/2110666045.jpg?sw=640",
+      "price": 59980,
+      "sourceLabel": "セブンネット",
+      "textWithLink": "🔥【在庫復活】ゲーム機・限定版\nNintendo Switch 2（日本語・国内専用）\n¥59,980／セブンネット\nhttps://7net.omni7.jp/detail/2110666045.html",
+      "textNoLink": "🔥【在庫復活】ゲーム機・限定版\nNintendo Switch 2（日本語・国内専用）\n¥59,980／セブンネット\n🔗 詳細はプロフィールのリンクから",
+      "posted": {}
+    },
+    {
       "id": "clabo:356757:new",
       "detectedAt": "2026-12-25T02:57:26.667Z",
       "watchLabel": "遊戯王",
@@ -1468,36 +1498,6 @@
       "sourceLabel": "タワレコ",
       "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\nDa-iCE ARENA TOUR 2026 -TERMiNaL-＜初回生産限定盤＞\n¥27,700／タワレコ\nhttps://tower.jp/item/8162306",
       "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\nDa-iCE ARENA TOUR 2026 -TERMiNaL-＜初回生産限定盤＞\n¥27,700／タワレコ\n🔗 詳細はプロフィールのリンクから",
-      "posted": {}
-    },
-    {
-      "id": "tower:8152506:new",
-      "detectedAt": "2026-10-27T23:59:13.631Z",
-      "watchLabel": "限定盤・グッズ",
-      "label": "新着・予約開始",
-      "emoji": "🆕",
-      "title": "M25 [CD+Blu-ray Disc]＜初回生産限定盤＞",
-      "url": "https://tower.jp/item/8152506",
-      "image": "https://cdn.tower.jp/za/m/9W/zaP5_H9015129W.JPG",
-      "price": 8800,
-      "sourceLabel": "タワレコ",
-      "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\nM25 [CD+Blu-ray Disc]＜初回生産限定盤＞\n¥8,800／タワレコ\nhttps://tower.jp/item/8152506",
-      "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\nM25 [CD+Blu-ray Disc]＜初回生産限定盤＞\n¥8,800／タワレコ\n🔗 詳細はプロフィールのリンクから",
-      "posted": {}
-    },
-    {
-      "id": "tower:8154807:new",
-      "detectedAt": "2026-10-27T23:59:13.631Z",
-      "watchLabel": "限定盤・グッズ",
-      "label": "新着・予約開始",
-      "emoji": "🆕",
-      "title": "Blank Canvas [CD+DVD]＜初回限定:映像盤＞",
-      "url": "https://tower.jp/item/8154807",
-      "image": "https://cdn.tower.jp/za/m/9W/zaP5_G3948409W.JPG",
-      "price": 5000,
-      "sourceLabel": "タワレコ",
-      "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\nBlank Canvas [CD+DVD]＜初回限定:映像盤＞\n¥5,000／タワレコ\nhttps://tower.jp/item/8154807",
-      "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\nBlank Canvas [CD+DVD]＜初回限定:映像盤＞\n¥5,000／タワレコ\n🔗 詳細はプロフィールのリンクから",
       "posted": {}
     }
   ]

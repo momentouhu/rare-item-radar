@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-25T02:57:39.791Z",
+  "updatedAt": "2026-12-25T10:00:10.422Z",
   "events": [
+    {
+      "type": "restock",
+      "item": {
+        "id": "sevennet:2110666045",
+        "source": "sevennet",
+        "sourceLabel": "セブンネット",
+        "title": "Nintendo Switch 2（日本語・国内専用）",
+        "url": "https://7net.omni7.jp/detail/2110666045.html",
+        "rawUrl": "https://7net.omni7.jp/detail/2110666045.html",
+        "image": "https://7net.omni7.jp/dw/image/v2/BLHS_PRD/on/demandware.static/-/Sites-goodsGame-m-catalog/ja_JP/dw2d00bf15/033022/2110666045.jpg?sw=640",
+        "price": 59980,
+        "inStock": true,
+        "shop": "セブンネットショッピング",
+        "reviewCount": null,
+        "reviewAverage": null
+      },
+      "label": "在庫復活",
+      "emoji": "🔥",
+      "score": 120,
+      "watchId": "game-hw",
+      "watchLabel": "ゲーム機・限定版",
+      "detectedAt": "2026-12-25T10:00:09.978Z",
+      "post": {
+        "textWithLink": "🔥【在庫復活】ゲーム機・限定版\nNintendo Switch 2（日本語・国内専用）\n¥59,980／セブンネット\nhttps://7net.omni7.jp/detail/2110666045.html",
+        "textNoLink": "🔥【在庫復活】ゲーム機・限定版\nNintendo Switch 2（日本語・国内専用）\n¥59,980／セブンネット\n🔗 詳細はプロフィールのリンクから",
+        "lenWithLink": 115,
+        "lenNoLink": 125,
+        "image": "https://7net.omni7.jp/dw/image/v2/BLHS_PRD/on/demandware.static/-/Sites-goodsGame-m-catalog/ja_JP/dw2d00bf15/033022/2110666045.jpg?sw=640"
+      }
+    },
+    {
+      "type": "restock",
+      "item": {
+        "id": "sevennet:2190052484",
+        "source": "sevennet",
+        "sourceLabel": "セブンネット",
+        "title": "Nintendo Switch 2（日本語・国内専用） 選べるソフト セット(マリオカート ワールド/Nintendo Switch Sports Resort/トモダチコレクション わくわく生活)",
+        "url": "https://7net.omni7.jp/detail/2190052484.html",
+        "rawUrl": "https://7net.omni7.jp/detail/2190052484.html",
+        "image": "https://7net.omni7.jp/dw/image/v2/BLHS_PRD/on/demandware.static/-/Sites-goodsGame-m-catalog/ja_JP/dw56df53f0/033022/4902370555257.jpg?sw=640",
+        "price": 63980,
+        "inStock": true,
+        "shop": "セブンネットショッピング",
+        "reviewCount": null,
+        "reviewAverage": null
+      },
+      "label": "在庫復活",
+      "emoji": "🔥",
+      "score": 120,
+      "watchId": "game-hw",
+      "watchLabel": "ゲーム機・限定版",
+      "detectedAt": "2026-12-25T10:00:10.070Z",
+      "post": {
+        "textWithLink": "🔥【在庫復活】ゲーム機・限定版\nNintendo Switch 2（日本語・国内専用） 選べるソフト セット(マリオカート ワールド/Nintendo Switch Sports Resort/トモダチコ…\n¥63,980／セブンネット\nhttps://7net.omni7.jp/detail/2190052484.html",
+        "textNoLink": "🔥【在庫復活】ゲーム機・限定版\nNintendo Switch 2（日本語・国内専用） 選べるソフト セット(マリオカート ワールド/Nintendo Switch Sports Resort/トモダチコ…\n¥63,980／セブンネット\n🔗 詳細はプロフィールのリンクから",
+        "lenWithLink": 200,
+        "lenNoLink": 210,
+        "image": "https://7net.omni7.jp/dw/image/v2/BLHS_PRD/on/demandware.static/-/Sites-goodsGame-m-catalog/ja_JP/dw56df53f0/033022/4902370555257.jpg?sw=640"
+      }
+    },
     {
       "type": "restock",
       "item": {
@@ -8959,66 +9019,6 @@
         "lenWithLink": 100,
         "lenNoLink": 110,
         "image": "https://cdn.tower.jp/za/m/3W/zaP5_H1375993W.JPG"
-      }
-    },
-    {
-      "type": "restock",
-      "item": {
-        "id": "tower:8052873",
-        "source": "tower",
-        "sourceLabel": "タワレコ",
-        "title": "UNBOUND [CD+Blu-ray Disc+タオル]＜初回限定盤＞",
-        "url": "https://tower.jp/item/8052873",
-        "rawUrl": "https://tower.jp/item/8052873",
-        "image": "https://cdn.tower.jp/za/m/0W/zaP5_G3949340W.JPG",
-        "price": 10230,
-        "inStock": true,
-        "shop": "タワーレコード",
-        "reviewCount": null,
-        "reviewAverage": null
-      },
-      "label": "在庫復活",
-      "emoji": "🔥",
-      "score": 120,
-      "watchId": "tower-goods",
-      "watchLabel": "限定盤・グッズ",
-      "detectedAt": "2026-10-06T09:17:35.788Z",
-      "post": {
-        "textWithLink": "🔥【在庫復活】限定盤・グッズ\nUNBOUND [CD+Blu-ray Disc+タオル]＜初回限定盤＞\n¥10,230／タワレコ\nhttps://tower.jp/item/8052873",
-        "textNoLink": "🔥【在庫復活】限定盤・グッズ\nUNBOUND [CD+Blu-ray Disc+タオル]＜初回限定盤＞\n¥10,230／タワレコ\n🔗 詳細はプロフィールのリンクから",
-        "lenWithLink": 118,
-        "lenNoLink": 128,
-        "image": "https://cdn.tower.jp/za/m/0W/zaP5_G3949340W.JPG"
-      }
-    },
-    {
-      "type": "new",
-      "item": {
-        "id": "tower:8162276",
-        "source": "tower",
-        "sourceLabel": "タワレコ",
-        "title": "MEGA GOLDEN＜初回限定盤B＞",
-        "url": "https://tower.jp/item/8162276",
-        "rawUrl": "https://tower.jp/item/8162276",
-        "image": "https://cdn.tower.jp/za/m/4W/zaP5_H1377624W.JPG",
-        "price": 4950,
-        "inStock": true,
-        "shop": "タワーレコード",
-        "reviewCount": null,
-        "reviewAverage": null
-      },
-      "label": "新着・予約開始",
-      "emoji": "🆕",
-      "score": 100,
-      "watchId": "tower-goods",
-      "watchLabel": "限定盤・グッズ",
-      "detectedAt": "2026-10-06T02:28:31.110Z",
-      "post": {
-        "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\nMEGA GOLDEN＜初回限定盤B＞\n¥4,950／タワレコ\nhttps://tower.jp/item/8162276",
-        "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\nMEGA GOLDEN＜初回限定盤B＞\n¥4,950／タワレコ\n🔗 詳細はプロフィールのリンクから",
-        "lenWithLink": 103,
-        "lenNoLink": 113,
-        "image": "https://cdn.tower.jp/za/m/4W/zaP5_H1377624W.JPG"
       }
     }
   ]
