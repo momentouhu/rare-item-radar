@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "clabo:356757:new",
+      "detectedAt": "2026-12-25T02:57:26.667Z",
+      "watchLabel": "遊戯王",
+      "label": "新着・予約開始",
+      "emoji": "🆕",
+      "title": "【遊戯】ドラゴンメイド・パルラ【クォーターセンチュリー/効果】QCTB-JP009",
+      "url": "https://www.c-labo-online.jp/product/356757",
+      "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f79676f5f716374625f303030382e6a706700333230000074006669745f686569676874.jpg",
+      "price": 2780,
+      "sourceLabel": "カードラボ",
+      "textWithLink": "🆕【新着・予約開始】遊戯王\n【遊戯】ドラゴンメイド・パルラ【クォーターセンチュリー/効果】QCTB-JP009\n¥2,780／カードラボ\nhttps://www.c-labo-online.jp/product/356757",
+      "textNoLink": "🆕【新着・予約開始】遊戯王\n【遊戯】ドラゴンメイド・パルラ【クォーターセンチュリー/効果】QCTB-JP009\n¥2,780／カードラボ\n🔗 詳細はプロフィールのリンクから",
+      "posted": {}
+    },
+    {
       "id": "clabo:294933:new",
       "detectedAt": "2026-12-24T03:38:01.753Z",
       "watchLabel": "遊戯王",
@@ -1483,21 +1498,6 @@
       "sourceLabel": "タワレコ",
       "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\nBlank Canvas [CD+DVD]＜初回限定:映像盤＞\n¥5,000／タワレコ\nhttps://tower.jp/item/8154807",
       "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\nBlank Canvas [CD+DVD]＜初回限定:映像盤＞\n¥5,000／タワレコ\n🔗 詳細はプロフィールのリンクから",
-      "posted": {}
-    },
-    {
-      "id": "clabo:339521:restock",
-      "detectedAt": "2026-10-27T23:58:27.561Z",
-      "watchLabel": "ガンダムカードゲーム",
-      "label": "在庫復活",
-      "emoji": "🔥",
-      "title": "[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]",
-      "url": "https://www.c-labo-online.jp/product/339521",
-      "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f32303235303830365f6363623162632e6a706700333230000074006669745f686569676874.jpg",
-      "price": 5808,
-      "sourceLabel": "カードラボ",
-      "textWithLink": "🔥【在庫復活】ガンダムカードゲーム\n[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]\n¥5,808／カードラボ\nhttps://www.c-labo-online.jp/product/339521",
-      "textNoLink": "🔥【在庫復活】ガンダムカードゲーム\n[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]\n¥5,808／カードラボ\n🔗 詳細はプロフィールのリンクから",
       "posted": {}
     }
   ]
