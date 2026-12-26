@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-26T15:53:23.474Z",
+  "updatedAt": "2026-12-26T20:00:15.013Z",
   "events": [
+    {
+      "type": "restock",
+      "item": {
+        "id": "clabo:378688",
+        "source": "clabo",
+        "sourceLabel": "カードラボ",
+        "title": "[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]",
+        "url": "https://www.c-labo-online.jp/product/378688",
+        "rawUrl": "https://www.c-labo-online.jp/product/378688",
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f32303235303830365f6363623162632e6a706700333230000074006669745f686569676874.jpg",
+        "price": 5808,
+        "inStock": true,
+        "shop": "カードラボ",
+        "reviewCount": null,
+        "reviewAverage": null
+      },
+      "label": "在庫復活",
+      "emoji": "🔥",
+      "score": 120,
+      "watchId": "gundam-cg",
+      "watchLabel": "ガンダムカードゲーム",
+      "detectedAt": "2026-12-26T19:59:51.696Z",
+      "post": {
+        "textWithLink": "🔥【在庫復活】ガンダムカードゲーム\n[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]\n¥5,808／カードラボ\nhttps://www.c-labo-online.jp/product/378688",
+        "textNoLink": "🔥【在庫復活】ガンダムカードゲーム\n[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]\n¥5,808／カードラボ\n🔗 詳細はプロフィールのリンクから",
+        "lenWithLink": 176,
+        "lenNoLink": 186,
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f32303235303830365f6363623162632e6a706700333230000074006669745f686569676874.jpg"
+      }
+    },
     {
       "type": "restock",
       "item": {
@@ -8989,36 +9019,6 @@
         "lenWithLink": 160,
         "lenNoLink": 170,
         "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f79676f5f716374625f303030382e6a706700333230000074006669745f686569676874.jpg"
-      }
-    },
-    {
-      "type": "new",
-      "item": {
-        "id": "sevennet:2190052484",
-        "source": "sevennet",
-        "sourceLabel": "セブンネット",
-        "title": "Nintendo Switch 2（日本語・国内専用） 選べるソフト セット(マリオカート ワールド/Nintendo Switch Sports Resort/トモダチコレクション わくわく生活)",
-        "url": "https://7net.omni7.jp/detail/2190052484.html",
-        "rawUrl": "https://7net.omni7.jp/detail/2190052484.html",
-        "image": "https://7net.omni7.jp/dw/image/v2/BLHS_PRD/on/demandware.static/-/Sites-goodsGame-m-catalog/ja_JP/dw56df53f0/033022/4902370555257.jpg?sw=640",
-        "price": 63980,
-        "inStock": true,
-        "shop": "セブンネットショッピング",
-        "reviewCount": null,
-        "reviewAverage": null
-      },
-      "label": "新着・予約開始",
-      "emoji": "🆕",
-      "score": 100,
-      "watchId": "game-hw",
-      "watchLabel": "ゲーム機・限定版",
-      "detectedAt": "2026-10-06T21:10:08.310Z",
-      "post": {
-        "textWithLink": "🆕【新着・予約開始】ゲーム機・限定版\nNintendo Switch 2（日本語・国内専用） 選べるソフト セット(マリオカート ワールド/Nintendo Switch Sports Resort/トモダチコ…\n¥63,980／セブンネット\nhttps://7net.omni7.jp/detail/2190052484.html",
-        "textNoLink": "🆕【新着・予約開始】ゲーム機・限定版\nNintendo Switch 2（日本語・国内専用） 選べるソフト セット(マリオカート ワールド/Nintendo Switch Sports Resort/トモダチコ…\n¥63,980／セブンネット\n🔗 詳細はプロフィールのリンクから",
-        "lenWithLink": 206,
-        "lenNoLink": 216,
-        "image": "https://7net.omni7.jp/dw/image/v2/BLHS_PRD/on/demandware.static/-/Sites-goodsGame-m-catalog/ja_JP/dw56df53f0/033022/4902370555257.jpg?sw=640"
       }
     }
   ]

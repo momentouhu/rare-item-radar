@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "clabo:378688:restock",
+      "detectedAt": "2026-12-26T19:59:51.696Z",
+      "watchLabel": "ガンダムカードゲーム",
+      "label": "在庫復活",
+      "emoji": "🔥",
+      "title": "[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]",
+      "url": "https://www.c-labo-online.jp/product/378688",
+      "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f32303235303830365f6363623162632e6a706700333230000074006669745f686569676874.jpg",
+      "price": 5808,
+      "sourceLabel": "カードラボ",
+      "textWithLink": "🔥【在庫復活】ガンダムカードゲーム\n[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]\n¥5,808／カードラボ\nhttps://www.c-labo-online.jp/product/378688",
+      "textNoLink": "🔥【在庫復活】ガンダムカードゲーム\n[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]\n¥5,808／カードラボ\n🔗 詳細はプロフィールのリンクから",
+      "posted": {}
+    },
+    {
       "id": "sevennet:2190052484:restock",
       "detectedAt": "2026-12-25T10:00:10.070Z",
       "watchLabel": "ゲーム機・限定版",
@@ -1483,21 +1498,6 @@
       "sourceLabel": "タワレコ",
       "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\n『ぽこ あ ポケモン』オフィシャル攻略ガイド\n¥2,640／タワレコ\nhttps://tower.jp/item/8191824",
       "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\n『ぽこ あ ポケモン』オフィシャル攻略ガイド\n¥2,640／タワレコ\n🔗 詳細はプロフィールのリンクから",
-      "posted": {}
-    },
-    {
-      "id": "tower:8162306:new",
-      "detectedAt": "2026-10-27T23:59:13.631Z",
-      "watchLabel": "限定盤・グッズ",
-      "label": "新着・予約開始",
-      "emoji": "🆕",
-      "title": "Da-iCE ARENA TOUR 2026 -TERMiNaL-＜初回生産限定盤＞",
-      "url": "https://tower.jp/item/8162306",
-      "image": "https://cdn.tower.jp/za/m/8W/zaP5_G4894728W.JPG",
-      "price": 27700,
-      "sourceLabel": "タワレコ",
-      "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\nDa-iCE ARENA TOUR 2026 -TERMiNaL-＜初回生産限定盤＞\n¥27,700／タワレコ\nhttps://tower.jp/item/8162306",
-      "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\nDa-iCE ARENA TOUR 2026 -TERMiNaL-＜初回生産限定盤＞\n¥27,700／タワレコ\n🔗 詳細はプロフィールのリンクから",
       "posted": {}
     }
   ]
