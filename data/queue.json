@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "clabo:383770:restock",
+      "detectedAt": "2026-12-28T09:41:10.690Z",
+      "watchLabel": "ガンダムカードゲーム",
+      "label": "在庫復活",
+      "emoji": "🔥",
+      "title": "[新品ボックス] ガンダムカードゲーム ブースターパック Freedom Ascension【GD05】(1 BOX =24パック) [2607/25]",
+      "url": "https://www.c-labo-online.jp/product/383770",
+      "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f32303236303531325f3437616635662e6a706700333230000074006669745f686569676874.jpg",
+      "price": 6000,
+      "sourceLabel": "カードラボ",
+      "textWithLink": "🔥【在庫復活】ガンダムカードゲーム\n[新品ボックス] ガンダムカードゲーム ブースターパック Freedom Ascension【GD05】(1 BOX =24パック) [2607/25]\n¥6,000／カードラボ\nhttps://www.c-labo-online.jp/product/383770",
+      "textNoLink": "🔥【在庫復活】ガンダムカードゲーム\n[新品ボックス] ガンダムカードゲーム ブースターパック Freedom Ascension【GD05】(1 BOX =24パック) [2607/25]\n¥6,000／カードラボ\n🔗 詳細はプロフィールのリンクから",
+      "posted": {}
+    },
+    {
       "id": "clabo:356625:new",
       "detectedAt": "2026-12-28T02:01:12.042Z",
       "watchLabel": "遊戯王",
@@ -1483,21 +1498,6 @@
       "sourceLabel": "タワレコ",
       "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\nCheetah＜通常盤＞\n¥2,750／タワレコ\nhttps://tower.jp/item/8164298",
       "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\nCheetah＜通常盤＞\n¥2,750／タワレコ\n🔗 詳細はプロフィールのリンクから",
-      "posted": {}
-    },
-    {
-      "id": "tower:8148568:new",
-      "detectedAt": "2026-10-29T01:39:45.705Z",
-      "watchLabel": "限定盤・グッズ",
-      "label": "新着・予約開始",
-      "emoji": "🆕",
-      "title": "Tier１＜通常盤＞",
-      "url": "https://tower.jp/item/8148568",
-      "image": "https://cdn.tower.jp/za/m/4W/zaP5_G3951464W.JPG",
-      "price": 2750,
-      "sourceLabel": "タワレコ",
-      "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\nTier１＜通常盤＞\n¥2,750／タワレコ\nhttps://tower.jp/item/8148568",
-      "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\nTier１＜通常盤＞\n¥2,750／タワレコ\n🔗 詳細はプロフィールのリンクから",
       "posted": {}
     }
   ]
