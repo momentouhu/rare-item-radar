@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "clabo:339521:restock",
+      "detectedAt": "2026-12-29T19:44:10.210Z",
+      "watchLabel": "ガンダムカードゲーム",
+      "label": "在庫復活",
+      "emoji": "🔥",
+      "title": "[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]",
+      "url": "https://www.c-labo-online.jp/product/339521",
+      "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f32303235303830365f6363623162632e6a706700333230000074006669745f686569676874.jpg",
+      "price": 5808,
+      "sourceLabel": "カードラボ",
+      "textWithLink": "🔥【在庫復活】ガンダムカードゲーム\n[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]\n¥5,808／カードラボ\nhttps://www.c-labo-online.jp/product/339521",
+      "textNoLink": "🔥【在庫復活】ガンダムカードゲーム\n[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]\n¥5,808／カードラボ\n🔗 詳細はプロフィールのリンクから",
+      "posted": {}
+    },
+    {
       "id": "clabo:430343:new",
       "detectedAt": "2026-12-29T11:32:59.905Z",
       "watchLabel": "ワンピースカード",
@@ -1483,21 +1498,6 @@
       "sourceLabel": "カードラボ",
       "textWithLink": "🆕【新着・予約開始】ガンダムカードゲーム\n[新品ボックス] ガンダムカードゲーム ブースターパック Freedom Ascension【GD05】(1 BOX =24パック) [2607/25]\n¥6,000／カードラボ\nhttps://www.c-labo-online.jp/product/415465",
       "textNoLink": "🆕【新着・予約開始】ガンダムカードゲーム\n[新品ボックス] ガンダムカードゲーム ブースターパック Freedom Ascension【GD05】(1 BOX =24パック) [2607/25]\n¥6,000／カードラボ\n🔗 詳細はプロフィールのリンクから",
-      "posted": {}
-    },
-    {
-      "id": "tower:8152870:new",
-      "detectedAt": "2026-10-29T01:39:45.705Z",
-      "watchLabel": "限定盤・グッズ",
-      "label": "新着・予約開始",
-      "emoji": "🆕",
-      "title": "椎名林檎 党大会 令和八年列島巡回 [DVD+ブックレット]＜初回限定盤＞",
-      "url": "https://tower.jp/item/8152870",
-      "image": "https://cdn.tower.jp/za/m/1W/zaP5_H1375321W.JPG",
-      "price": 6600,
-      "sourceLabel": "タワレコ",
-      "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\n椎名林檎 党大会 令和八年列島巡回 [DVD+ブックレット]＜初回限定盤＞\n¥6,600／タワレコ\nhttps://tower.jp/item/8152870",
-      "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\n椎名林檎 党大会 令和八年列島巡回 [DVD+ブックレット]＜初回限定盤＞\n¥6,600／タワレコ\n🔗 詳細はプロフィールのリンクから",
       "posted": {}
     }
   ]
