@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-29T03:32:03.041Z",
+  "updatedAt": "2026-12-29T11:34:28.366Z",
   "events": [
+    {
+      "type": "new",
+      "item": {
+        "id": "clabo:430343",
+        "source": "clabo",
+        "sourceLabel": "カードラボ",
+        "title": "カードラボオンラインショップ 冬福袋 【2026】[ 予約 /2612]",
+        "url": "https://www.c-labo-online.jp/product/430343",
+        "rawUrl": "https://www.c-labo-online.jp/product/430343",
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f6f636e6b5f73616d706c652e6a70670033323000534f4c44204f55540074006669745f686569676874.jpg",
+        "price": 0,
+        "inStock": false,
+        "shop": "カードラボ",
+        "reviewCount": null,
+        "reviewAverage": null
+      },
+      "label": "新着・予約開始",
+      "emoji": "🆕",
+      "score": 100,
+      "watchId": "onepiece",
+      "watchLabel": "ワンピースカード",
+      "detectedAt": "2026-12-29T11:32:59.905Z",
+      "post": {
+        "textWithLink": "🆕【新着・予約開始】ワンピースカード\nカードラボオンラインショップ 冬福袋 【2026】[ 予約 /2612]\n価格未定／カードラボ\nhttps://www.c-labo-online.jp/product/430343\n#ワンピカード #ONEPIECEカードゲーム",
+        "textNoLink": "🆕【新着・予約開始】ワンピースカード\nカードラボオンラインショップ 冬福袋 【2026】[ 予約 /2612]\n価格未定／カードラボ\n🔗 詳細はプロフィールのリンクから\n#ワンピカード #ONEPIECEカードゲーム",
+        "lenWithLink": 175,
+        "lenNoLink": 185,
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f6f636e6b5f73616d706c652e6a70670033323000534f4c44204f55540074006669745f686569676874.jpg"
+      }
+    },
     {
       "type": "new",
       "item": {
@@ -8988,36 +9018,6 @@
         "lenWithLink": 103,
         "lenNoLink": 113,
         "image": ""
-      }
-    },
-    {
-      "type": "new",
-      "item": {
-        "id": "tower:8155497",
-        "source": "tower",
-        "sourceLabel": "タワレコ",
-        "title": "Touch [CD+DVD]＜初回限定盤＞",
-        "url": "https://tower.jp/item/8155497",
-        "rawUrl": "https://tower.jp/item/8155497",
-        "image": "https://cdn.tower.jp/za/m/6W/zaP5_G3946916W.JPG",
-        "price": 3850,
-        "inStock": true,
-        "shop": "タワーレコード",
-        "reviewCount": null,
-        "reviewAverage": null
-      },
-      "label": "新着・予約開始",
-      "emoji": "🆕",
-      "score": 100,
-      "watchId": "tower-goods",
-      "watchLabel": "限定盤・グッズ",
-      "detectedAt": "2026-10-08T00:23:23.458Z",
-      "post": {
-        "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\nTouch [CD+DVD]＜初回限定盤＞\n¥3,850／タワレコ\nhttps://tower.jp/item/8155497",
-        "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\nTouch [CD+DVD]＜初回限定盤＞\n¥3,850／タワレコ\n🔗 詳細はプロフィールのリンクから",
-        "lenWithLink": 105,
-        "lenNoLink": 115,
-        "image": "https://cdn.tower.jp/za/m/6W/zaP5_G3946916W.JPG"
       }
     }
   ]

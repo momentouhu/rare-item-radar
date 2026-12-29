@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "clabo:430343:new",
+      "detectedAt": "2026-12-29T11:32:59.905Z",
+      "watchLabel": "ワンピースカード",
+      "label": "新着・予約開始",
+      "emoji": "🆕",
+      "title": "カードラボオンラインショップ 冬福袋 【2026】[ 予約 /2612]",
+      "url": "https://www.c-labo-online.jp/product/430343",
+      "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f6f636e6b5f73616d706c652e6a70670033323000534f4c44204f55540074006669745f686569676874.jpg",
+      "price": 0,
+      "sourceLabel": "カードラボ",
+      "textWithLink": "🆕【新着・予約開始】ワンピースカード\nカードラボオンラインショップ 冬福袋 【2026】[ 予約 /2612]\n価格未定／カードラボ\nhttps://www.c-labo-online.jp/product/430343\n#ワンピカード #ONEPIECEカードゲーム",
+      "textNoLink": "🆕【新着・予約開始】ワンピースカード\nカードラボオンラインショップ 冬福袋 【2026】[ 予約 /2612]\n価格未定／カードラボ\n🔗 詳細はプロフィールのリンクから\n#ワンピカード #ONEPIECEカードゲーム",
+      "posted": {}
+    },
+    {
       "id": "clabo:294958:new",
       "detectedAt": "2026-12-29T03:31:59.446Z",
       "watchLabel": "遊戯王",
@@ -1483,21 +1498,6 @@
       "sourceLabel": "タワレコ",
       "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\n椎名林檎 党大会 令和八年列島巡回 [DVD+ブックレット]＜初回限定盤＞\n¥6,600／タワレコ\nhttps://tower.jp/item/8152870",
       "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\n椎名林檎 党大会 令和八年列島巡回 [DVD+ブックレット]＜初回限定盤＞\n¥6,600／タワレコ\n🔗 詳細はプロフィールのリンクから",
-      "posted": {}
-    },
-    {
-      "id": "tower:8152161:new",
-      "detectedAt": "2026-10-29T01:39:45.705Z",
-      "watchLabel": "限定盤・グッズ",
-      "label": "新着・予約開始",
-      "emoji": "🆕",
-      "title": "あなたの声になれたら [CD+Blu-ray Disc+ブックレット]＜初回生産限定盤＞",
-      "url": "https://tower.jp/item/8152161",
-      "image": "https://cdn.tower.jp/za/m/2W/zaP5_H1383712W.JPG",
-      "price": 6600,
-      "sourceLabel": "タワレコ",
-      "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\nあなたの声になれたら [CD+Blu-ray Disc+ブックレット]＜初回生産限定盤＞\n¥6,600／タワレコ\nhttps://tower.jp/item/8152161",
-      "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\nあなたの声になれたら [CD+Blu-ray Disc+ブックレット]＜初回生産限定盤＞\n¥6,600／タワレコ\n🔗 詳細はプロフィールのリンクから",
       "posted": {}
     }
   ]
