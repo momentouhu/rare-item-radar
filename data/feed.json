@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-29T19:44:34.076Z",
+  "updatedAt": "2026-12-30T01:15:37.942Z",
   "events": [
+    {
+      "type": "restock",
+      "item": {
+        "id": "clabo:378688",
+        "source": "clabo",
+        "sourceLabel": "カードラボ",
+        "title": "[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]",
+        "url": "https://www.c-labo-online.jp/product/378688",
+        "rawUrl": "https://www.c-labo-online.jp/product/378688",
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f32303235303830365f6363623162632e6a706700333230000074006669745f686569676874.jpg",
+        "price": 5808,
+        "inStock": true,
+        "shop": "カードラボ",
+        "reviewCount": null,
+        "reviewAverage": null
+      },
+      "label": "在庫復活",
+      "emoji": "🔥",
+      "score": 120,
+      "watchId": "gundam-cg",
+      "watchLabel": "ガンダムカードゲーム",
+      "detectedAt": "2026-12-30T01:15:13.143Z",
+      "post": {
+        "textWithLink": "🔥【在庫復活】ガンダムカードゲーム\n[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]\n¥5,808／カードラボ\nhttps://www.c-labo-online.jp/product/378688",
+        "textNoLink": "🔥【在庫復活】ガンダムカードゲーム\n[新品ボックス] ガンダムカードゲーム ブースターパック Dual Impact【GD02】(1 BOX =24パック) [10/25]\n¥5,808／カードラボ\n🔗 詳細はプロフィールのリンクから",
+        "lenWithLink": 176,
+        "lenNoLink": 186,
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f32303235303830365f6363623162632e6a706700333230000074006669745f686569676874.jpg"
+      }
+    },
     {
       "type": "restock",
       "item": {
@@ -8988,36 +9018,6 @@
         "lenWithLink": 99,
         "lenNoLink": 109,
         "image": "https://cdn.tower.jp/za/m/4W/zaP5_G3934814W.JPG"
-      }
-    },
-    {
-      "type": "new",
-      "item": {
-        "id": "tower:8173052",
-        "source": "tower",
-        "sourceLabel": "タワレコ",
-        "title": "《3形態同時購入特典予約キャンペーン限定トレカ付セット》AAO＜初回限定盤A+初回限定盤B+通常盤/11TH SINGLE \"AAO\" 発売記念全員トレカお渡し会ご招待エントリーコード付＞",
-        "url": "https://tower.jp/item/8173052",
-        "rawUrl": "https://tower.jp/item/8173052",
-        "image": "https://cdn.tower.jp/za/m/51/2050269097851.jpg",
-        "price": 5200,
-        "inStock": true,
-        "shop": "タワーレコード",
-        "reviewCount": null,
-        "reviewAverage": null
-      },
-      "label": "新着・予約開始",
-      "emoji": "🆕",
-      "score": 100,
-      "watchId": "tower-goods",
-      "watchLabel": "限定盤・グッズ",
-      "detectedAt": "2026-10-08T00:23:23.458Z",
-      "post": {
-        "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\n《3形態同時購入特典予約キャンペーン限定トレカ付セット》AAO＜初回限定盤A+初回限定盤B+通常盤/11TH SINGLE \"AAO\" 発売記念全…\n¥5,200／タワレコ\nhttps://tower.jp/item/8173052",
-        "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\n《3形態同時購入特典予約キャンペーン限定トレカ付セット》AAO＜初回限定盤A+初回限定盤B+通常盤/11TH SINGLE \"AAO\" 発売記念全…\n¥5,200／タワレコ\n🔗 詳細はプロフィールのリンクから",
-        "lenWithLink": 198,
-        "lenNoLink": 208,
-        "image": "https://cdn.tower.jp/za/m/51/2050269097851.jpg"
       }
     }
   ]
