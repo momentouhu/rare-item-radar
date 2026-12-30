@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-30T16:27:23.427Z",
+  "updatedAt": "2026-12-30T22:21:53.162Z",
   "events": [
+    {
+      "type": "new",
+      "item": {
+        "id": "clabo:356665",
+        "source": "clabo",
+        "sourceLabel": "カードラボ",
+        "title": "【遊戯】共命の翼ガルーラ【プリズマティックシークレット/融合】25DB-JP029",
+        "url": "https://www.c-labo-online.jp/product/356665",
+        "rawUrl": "https://www.c-labo-online.jp/product/356665",
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f79676f5f323564625f303031302e6a706700333230000074006669745f686569676874.jpg",
+        "price": 2480,
+        "inStock": true,
+        "shop": "カードラボ",
+        "reviewCount": null,
+        "reviewAverage": null
+      },
+      "label": "新着・予約開始",
+      "emoji": "🆕",
+      "score": 100,
+      "watchId": "yugioh",
+      "watchLabel": "遊戯王",
+      "detectedAt": "2026-12-30T22:21:49.385Z",
+      "post": {
+        "textWithLink": "🆕【新着・予約開始】遊戯王\n【遊戯】共命の翼ガルーラ【プリズマティックシークレット/融合】25DB-JP029\n¥2,480／カードラボ\nhttps://www.c-labo-online.jp/product/356665",
+        "textNoLink": "🆕【新着・予約開始】遊戯王\n【遊戯】共命の翼ガルーラ【プリズマティックシークレット/融合】25DB-JP029\n¥2,480／カードラボ\n🔗 詳細はプロフィールのリンクから",
+        "lenWithLink": 142,
+        "lenNoLink": 152,
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f79676f5f323564625f303031302e6a706700333230000074006669745f686569676874.jpg"
+      }
+    },
     {
       "type": "restock",
       "item": {
@@ -8988,36 +9018,6 @@
         "lenWithLink": 198,
         "lenNoLink": 208,
         "image": ""
-      }
-    },
-    {
-      "type": "new",
-      "item": {
-        "id": "tower:8057897",
-        "source": "tower",
-        "sourceLabel": "タワレコ",
-        "title": "One day＜初回限定盤B＞",
-        "url": "https://tower.jp/item/8057897",
-        "rawUrl": "https://tower.jp/item/8057897",
-        "image": "https://cdn.tower.jp/za/m/4W/zaP5_G3934814W.JPG",
-        "price": 3300,
-        "inStock": true,
-        "shop": "タワーレコード",
-        "reviewCount": null,
-        "reviewAverage": null
-      },
-      "label": "新着・予約開始",
-      "emoji": "🆕",
-      "score": 100,
-      "watchId": "tower-goods",
-      "watchLabel": "限定盤・グッズ",
-      "detectedAt": "2026-10-08T00:23:23.458Z",
-      "post": {
-        "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\nOne day＜初回限定盤B＞\n¥3,300／タワレコ\nhttps://tower.jp/item/8057897",
-        "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\nOne day＜初回限定盤B＞\n¥3,300／タワレコ\n🔗 詳細はプロフィールのリンクから",
-        "lenWithLink": 99,
-        "lenNoLink": 109,
-        "image": "https://cdn.tower.jp/za/m/4W/zaP5_G3934814W.JPG"
       }
     }
   ]
