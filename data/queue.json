@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "clabo:356697:new",
+      "detectedAt": "2026-12-31T23:51:36.946Z",
+      "watchLabel": "遊戯王",
+      "label": "新着・予約開始",
+      "emoji": "🆕",
+      "title": "【遊戯】No-P.U.N.K.セアミン【クォーターセンチュリー/効果】QCTB-JP024",
+      "url": "https://www.c-labo-online.jp/product/356697",
+      "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f79676f5f716374625f303031312e6a70670033323000534f4c44204f55540074006669745f686569676874.jpg",
+      "price": 2580,
+      "sourceLabel": "カードラボ",
+      "textWithLink": "🆕【新着・予約開始】遊戯王\n【遊戯】No-P.U.N.K.セアミン【クォーターセンチュリー/効果】QCTB-JP024\n¥2,580／カードラボ\nhttps://www.c-labo-online.jp/product/356697",
+      "textNoLink": "🆕【新着・予約開始】遊戯王\n【遊戯】No-P.U.N.K.セアミン【クォーターセンチュリー/効果】QCTB-JP024\n¥2,580／カードラボ\n🔗 詳細はプロフィールのリンクから",
+      "posted": {}
+    },
+    {
       "id": "clabo:294931:new",
       "detectedAt": "2026-12-31T02:58:08.683Z",
       "watchLabel": "遊戯王",
@@ -1483,21 +1498,6 @@
       "sourceLabel": "タワレコ",
       "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\nLive In Amsterdam 1969＜初回限定盤＞\n¥2,790／タワレコ\nhttps://tower.jp/item/8182398",
       "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\nLive In Amsterdam 1969＜初回限定盤＞\n¥2,790／タワレコ\n🔗 詳細はプロフィールのリンクから",
-      "posted": {}
-    },
-    {
-      "id": "tower:8182403:new",
-      "detectedAt": "2026-10-29T08:12:23.403Z",
-      "watchLabel": "限定盤・グッズ",
-      "label": "新着・予約開始",
-      "emoji": "🆕",
-      "title": "Live In England 1972＜初回限定盤＞",
-      "url": "https://tower.jp/item/8182403",
-      "image": "https://cdn.tower.jp/za/m/88/4997184226288.jpg",
-      "price": 2790,
-      "sourceLabel": "タワレコ",
-      "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\nLive In England 1972＜初回限定盤＞\n¥2,790／タワレコ\nhttps://tower.jp/item/8182403",
-      "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\nLive In England 1972＜初回限定盤＞\n¥2,790／タワレコ\n🔗 詳細はプロフィールのリンクから",
       "posted": {}
     }
   ]
