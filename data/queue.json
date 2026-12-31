@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "id": "clabo:294931:new",
+      "detectedAt": "2026-12-31T02:58:08.683Z",
+      "watchLabel": "遊戯王",
+      "label": "新着・予約開始",
+      "emoji": "🆕",
+      "title": "【遊戯】星杯の神子イヴ【クォーターセンチュリー/☆5】QCTB-JP043",
+      "url": "https://www.c-labo-online.jp/product/294931",
+      "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f79676f5f716374625f303031372e6a70670033323000534f4c44204f55540074006669745f686569676874.jpg",
+      "price": 2180,
+      "sourceLabel": "カードラボ",
+      "textWithLink": "🆕【新着・予約開始】遊戯王\n【遊戯】星杯の神子イヴ【クォーターセンチュリー/☆5】QCTB-JP043\n¥2,180／カードラボ\nhttps://www.c-labo-online.jp/product/294931",
+      "textNoLink": "🆕【新着・予約開始】遊戯王\n【遊戯】星杯の神子イヴ【クォーターセンチュリー/☆5】QCTB-JP043\n¥2,180／カードラボ\n🔗 詳細はプロフィールのリンクから",
+      "posted": {}
+    },
+    {
+      "id": "clabo:294896:new",
+      "detectedAt": "2026-12-31T02:58:08.683Z",
+      "watchLabel": "遊戯王",
+      "label": "新着・予約開始",
+      "emoji": "🆕",
+      "title": "【遊戯】ドラゴンメイド・ラティス【クォーターセンチュリー/融合】QCTB-JP002",
+      "url": "https://www.c-labo-online.jp/product/294896",
+      "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f79676f5f716374625f303030322e6a70670033323000534f4c44204f55540074006669745f686569676874.jpg",
+      "price": 3780,
+      "sourceLabel": "カードラボ",
+      "textWithLink": "🆕【新着・予約開始】遊戯王\n【遊戯】ドラゴンメイド・ラティス【クォーターセンチュリー/融合】QCTB-JP002\n¥3,780／カードラボ\nhttps://www.c-labo-online.jp/product/294896",
+      "textNoLink": "🆕【新着・予約開始】遊戯王\n【遊戯】ドラゴンメイド・ラティス【クォーターセンチュリー/融合】QCTB-JP002\n¥3,780／カードラボ\n🔗 詳細はプロフィールのリンクから",
+      "posted": {}
+    },
+    {
       "id": "clabo:356665:new",
       "detectedAt": "2026-12-30T22:21:49.385Z",
       "watchLabel": "遊戯王",
@@ -1468,36 +1498,6 @@
       "sourceLabel": "タワレコ",
       "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\nLive In England 1972＜初回限定盤＞\n¥2,790／タワレコ\nhttps://tower.jp/item/8182403",
       "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\nLive In England 1972＜初回限定盤＞\n¥2,790／タワレコ\n🔗 詳細はプロフィールのリンクから",
-      "posted": {}
-    },
-    {
-      "id": "tower:8152868:restock",
-      "detectedAt": "2026-10-29T08:12:23.402Z",
-      "watchLabel": "限定盤・グッズ",
-      "label": "在庫復活",
-      "emoji": "🔥",
-      "title": "椎名林檎 党大会 令和八年列島巡回 [Blu-ray Disc+ブックレット]＜初回限定盤＞",
-      "url": "https://tower.jp/item/8152868",
-      "image": "https://cdn.tower.jp/za/m/0W/zaP5_H1375320W.JPG",
-      "price": 7700,
-      "sourceLabel": "タワレコ",
-      "textWithLink": "🔥【在庫復活】限定盤・グッズ\n椎名林檎 党大会 令和八年列島巡回 [Blu-ray Disc+ブックレット]＜初回限定盤＞\n¥7,700／タワレコ\nhttps://tower.jp/item/8152868",
-      "textNoLink": "🔥【在庫復活】限定盤・グッズ\n椎名林檎 党大会 令和八年列島巡回 [Blu-ray Disc+ブックレット]＜初回限定盤＞\n¥7,700／タワレコ\n🔗 詳細はプロフィールのリンクから",
-      "posted": {}
-    },
-    {
-      "id": "tower:8182421:new",
-      "detectedAt": "2026-10-29T08:12:23.402Z",
-      "watchLabel": "限定盤・グッズ",
-      "label": "新着・予約開始",
-      "emoji": "🆕",
-      "title": "Live 1975/76 (John Wetton Years)＜初回限定盤＞",
-      "url": "https://tower.jp/item/8182421",
-      "image": "https://cdn.tower.jp/za/m/25/4997184226325.jpg",
-      "price": 2790,
-      "sourceLabel": "タワレコ",
-      "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\nLive 1975/76 (John Wetton Years)＜初回限定盤＞\n¥2,790／タワレコ\nhttps://tower.jp/item/8182421",
-      "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\nLive 1975/76 (John Wetton Years)＜初回限定盤＞\n¥2,790／タワレコ\n🔗 詳細はプロフィールのリンクから",
       "posted": {}
     }
   ]
