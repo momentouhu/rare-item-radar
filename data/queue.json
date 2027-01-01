@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "clabo:294999:new",
+      "detectedAt": "2027-01-01T21:39:06.045Z",
+      "watchLabel": "遊戯王",
+      "label": "新着・予約開始",
+      "emoji": "🆕",
+      "title": "【遊戯】オルフェゴール・ガラテアi【クォーターセンチュリー/リンク-1】QCTB-JP033",
+      "url": "https://www.c-labo-online.jp/product/294999",
+      "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f79676f5f716374625f303030352e6a70670033323000534f4c44204f55540074006669745f686569676874.jpg",
+      "price": 2780,
+      "sourceLabel": "カードラボ",
+      "textWithLink": "🆕【新着・予約開始】遊戯王\n【遊戯】オルフェゴール・ガラテアi【クォーターセンチュリー/リンク-1】QCTB-JP033\n¥2,780／カードラボ\nhttps://www.c-labo-online.jp/product/294999",
+      "textNoLink": "🆕【新着・予約開始】遊戯王\n【遊戯】オルフェゴール・ガラテアi【クォーターセンチュリー/リンク-1】QCTB-JP033\n¥2,780／カードラボ\n🔗 詳細はプロフィールのリンクから",
+      "posted": {}
+    },
+    {
       "id": "clabo:403972:new",
       "detectedAt": "2027-01-01T14:41:09.164Z",
       "watchLabel": "ユニオンアリーナ",
@@ -1483,21 +1498,6 @@
       "sourceLabel": "タワレコ",
       "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\nベルリン芸術週間のセルジュ・チェリビダッケ＜初回生産限定盤＞\n¥12,100／タワレコ\nhttps://tower.jp/item/8141469",
       "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\nベルリン芸術週間のセルジュ・チェリビダッケ＜初回生産限定盤＞\n¥12,100／タワレコ\n🔗 詳細はプロフィールのリンクから",
-      "posted": {}
-    },
-    {
-      "id": "tower:8171912:new",
-      "detectedAt": "2026-10-30T00:15:05.342Z",
-      "watchLabel": "限定盤・グッズ",
-      "label": "新着・予約開始",
-      "emoji": "🆕",
-      "title": "ブラザーズ・イン・アームス＜生産限定盤＞",
-      "url": "https://tower.jp/item/8171912",
-      "image": "https://cdn.tower.jp/za/m/4W/zaP5_G4893694W.JPG",
-      "price": 3300,
-      "sourceLabel": "タワレコ",
-      "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\nブラザーズ・イン・アームス＜生産限定盤＞\n¥3,300／タワレコ\nhttps://tower.jp/item/8171912",
-      "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\nブラザーズ・イン・アームス＜生産限定盤＞\n¥3,300／タワレコ\n🔗 詳細はプロフィールのリンクから",
       "posted": {}
     }
   ]
