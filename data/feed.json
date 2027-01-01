@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-31T23:51:40.756Z",
+  "updatedAt": "2027-01-01T05:50:00.213Z",
   "events": [
+    {
+      "type": "new",
+      "item": {
+        "id": "clabo:294965",
+        "source": "clabo",
+        "sourceLabel": "カードラボ",
+        "title": "【遊戯】ドラゴンメイド・ラティス【クォーターセンチュリー/融合】QCTB-JP002",
+        "url": "https://www.c-labo-online.jp/product/294965",
+        "rawUrl": "https://www.c-labo-online.jp/product/294965",
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f79676f5f716374625f303030322e6a70670033323000534f4c44204f55540074006669745f686569676874.jpg",
+        "price": 3780,
+        "inStock": false,
+        "shop": "カードラボ",
+        "reviewCount": null,
+        "reviewAverage": null
+      },
+      "label": "新着・予約開始",
+      "emoji": "🆕",
+      "score": 100,
+      "watchId": "yugioh",
+      "watchLabel": "遊戯王",
+      "detectedAt": "2027-01-01T05:49:56.984Z",
+      "post": {
+        "textWithLink": "🆕【新着・予約開始】遊戯王\n【遊戯】ドラゴンメイド・ラティス【クォーターセンチュリー/融合】QCTB-JP002\n¥3,780／カードラボ\nhttps://www.c-labo-online.jp/product/294965",
+        "textNoLink": "🆕【新着・予約開始】遊戯王\n【遊戯】ドラゴンメイド・ラティス【クォーターセンチュリー/融合】QCTB-JP002\n¥3,780／カードラボ\n🔗 詳細はプロフィールのリンクから",
+        "lenWithLink": 144,
+        "lenNoLink": 154,
+        "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f79676f5f716374625f303030322e6a70670033323000534f4c44204f55540074006669745f686569676874.jpg"
+      }
+    },
     {
       "type": "new",
       "item": {
@@ -8988,36 +9018,6 @@
         "lenWithLink": 106,
         "lenNoLink": 116,
         "image": ""
-      }
-    },
-    {
-      "type": "new",
-      "item": {
-        "id": "tower:8039611",
-        "source": "tower",
-        "sourceLabel": "タワレコ",
-        "title": "GOSPEL＜初回限定盤＞",
-        "url": "https://tower.jp/item/8039611",
-        "rawUrl": "https://tower.jp/item/8039611",
-        "image": "https://cdn.tower.jp/za/m/7W/zaP5_H1371577W.JPG",
-        "price": 3960,
-        "inStock": true,
-        "shop": "タワーレコード",
-        "reviewCount": null,
-        "reviewAverage": null
-      },
-      "label": "新着・予約開始",
-      "emoji": "🆕",
-      "score": 100,
-      "watchId": "tower-goods",
-      "watchLabel": "限定盤・グッズ",
-      "detectedAt": "2026-10-08T00:23:23.458Z",
-      "post": {
-        "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\nGOSPEL＜初回限定盤＞\n¥3,960／タワレコ\nhttps://tower.jp/item/8039611",
-        "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\nGOSPEL＜初回限定盤＞\n¥3,960／タワレコ\n🔗 詳細はプロフィールのリンクから",
-        "lenWithLink": 97,
-        "lenNoLink": 107,
-        "image": "https://cdn.tower.jp/za/m/7W/zaP5_H1371577W.JPG"
       }
     }
   ]
