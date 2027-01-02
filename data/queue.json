@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "clabo:356717:new",
+      "detectedAt": "2027-01-02T02:30:07.244Z",
+      "watchLabel": "遊戯王",
+      "label": "新着・予約開始",
+      "emoji": "🆕",
+      "title": "【遊戯】ドラゴンメイド・パルラ【クォーターセンチュリー/効果】QCTB-JP009",
+      "url": "https://www.c-labo-online.jp/product/356717",
+      "image": "https://www.c-labo-online.jp/data/c-labo/_/70726f647563742f79676f5f716374625f303030382e6a706700333230000074006669745f686569676874.jpg",
+      "price": 2780,
+      "sourceLabel": "カードラボ",
+      "textWithLink": "🆕【新着・予約開始】遊戯王\n【遊戯】ドラゴンメイド・パルラ【クォーターセンチュリー/効果】QCTB-JP009\n¥2,780／カードラボ\nhttps://www.c-labo-online.jp/product/356717",
+      "textNoLink": "🆕【新着・予約開始】遊戯王\n【遊戯】ドラゴンメイド・パルラ【クォーターセンチュリー/効果】QCTB-JP009\n¥2,780／カードラボ\n🔗 詳細はプロフィールのリンクから",
+      "posted": {}
+    },
+    {
       "id": "clabo:294999:new",
       "detectedAt": "2027-01-01T21:39:06.045Z",
       "watchLabel": "遊戯王",
@@ -1483,21 +1498,6 @@
       "sourceLabel": "タワレコ",
       "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\nポケモン 赤・緑 スーパーミュージック・コレクション\n¥2,750／タワレコ\nhttps://tower.jp/item/4207801",
       "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\nポケモン 赤・緑 スーパーミュージック・コレクション\n¥2,750／タワレコ\n🔗 詳細はプロフィールのリンクから",
-      "posted": {}
-    },
-    {
-      "id": "tower:8141469:new",
-      "detectedAt": "2026-10-30T00:15:05.342Z",
-      "watchLabel": "限定盤・グッズ",
-      "label": "新着・予約開始",
-      "emoji": "🆕",
-      "title": "ベルリン芸術週間のセルジュ・チェリビダッケ＜初回生産限定盤＞",
-      "url": "https://tower.jp/item/8141469",
-      "image": "https://cdn.tower.jp/za/m/1W/zaP5_G3948431W.JPG",
-      "price": 12100,
-      "sourceLabel": "タワレコ",
-      "textWithLink": "🆕【新着・予約開始】限定盤・グッズ\nベルリン芸術週間のセルジュ・チェリビダッケ＜初回生産限定盤＞\n¥12,100／タワレコ\nhttps://tower.jp/item/8141469",
-      "textNoLink": "🆕【新着・予約開始】限定盤・グッズ\nベルリン芸術週間のセルジュ・チェリビダッケ＜初回生産限定盤＞\n¥12,100／タワレコ\n🔗 詳細はプロフィールのリンクから",
       "posted": {}
     }
   ]
